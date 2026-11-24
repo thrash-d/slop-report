@@ -1,0 +1,1337 @@
+[
+ {
+  "repo": "EL4CTEO/fast-anything",
+  "url": "https://github.com/EL4CTEO/fast-anything",
+  "stars": 3146,
+  "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same.",
+  "words": 732,
+  "alerts": 6,
+  "score": 8.2,
+  "top": [
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 5,
+    "snippet": "\n- **Compile time**:"
+   },
+   {
+    "rule": "Bold",
+    "message": "More than 4 bold phrases. Bold everything and nothing stands out.",
+    "count": 1,
+    "snippet": "<mark>**fast-anything**</mark> finds those functions, has your coding agent port *only the…"
+   }
+  ]
+ },
+ {
+  "repo": "ivall/xcl",
+  "url": "https://github.com/ivall/xcl",
+  "stars": 2984,
+  "description": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
+  "words": 1678,
+  "alerts": 14,
+  "score": 8.3,
+  "top": [
+   {
+    "rule": "Arrow",
+    "message": "Arrow character. Use words: 'to', 'then', or commas between menu steps.",
+    "count": 9,
+    "snippet": "# XCL – Xbox Series X|S <mark>→</mark> Windows compatibility layer"
+   },
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 3,
+    "snippet": "\n- **Gamepad:**"
+   },
+   {
+    "rule": "Bold",
+    "message": "More than 4 bold phrases. Bold everything and nothing stands out.",
+    "count": 1,
+    "snippet": "<mark>**Discord: &lt;https://discord.gg/xcl&gt;**</mark>"
+   }
+  ]
+ },
+ {
+  "repo": "Marvisak/VIctory",
+  "url": "https://github.com/Marvisak/VIctory",
+  "stars": 2453,
+  "description": "An attempt at running GTA VI on PC",
+  "words": 802,
+  "alerts": 2,
+  "score": 2.5,
+  "top": [
+   {
+    "rule": "Arrow",
+    "message": "Arrow character. Use words: 'to', 'then', or commas between menu steps.",
+    "count": 2,
+    "snippet": "Check **Committed** under **Task Manager <mark>→</mark> Performance → Memory**. If"
+   }
+  ]
+ },
+ {
+  "repo": "iamajmeena/neonclipping",
+  "url": "https://github.com/iamajmeena/neonclipping",
+  "stars": 2310,
+  "description": "Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).",
+  "words": 4817,
+  "alerts": 42,
+  "score": 8.7,
+  "top": [
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 20,
+    "snippet": "<mark>- **11 native layouts:**</mark> camera above/below gameplay, blurred fill, full-screen crop…"
+   },
+   {
+    "rule": "Arrow",
+    "message": "Arrow character. Use words: 'to', 'then', or commas between menu steps.",
+    "count": 6,
+    "snippet": "Open **My clips <mark>→</mark> Edit clip**. The saved editor includes all **11 speaker pos…"
+   },
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 5,
+    "snippet": "h · ह"
+   }
+  ]
+ },
+ {
+  "repo": "AFK-surf/xnulinux",
+  "url": "https://github.com/AFK-surf/xnulinux",
+  "stars": 2122,
+  "description": "XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)",
+  "words": 1285,
+  "alerts": 9,
+  "score": 7.0,
+  "top": [
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 6,
+    "snippet": "\n- **CPUs**:"
+   },
+   {
+    "rule": "Arrow",
+    "message": "Arrow character. Use words: 'to', 'then', or commas between menu steps.",
+    "count": 2,
+    "snippet": "host&#x27;s GPU through the DRM bridge (`kexts/XnuDrm` <mark>→</mark> host call → `gpu/xnu-drm/xnudrmd` → the Linux render node),…"
+   },
+   {
+    "rule": "Bold",
+    "message": "More than 4 bold phrases. Bold everything and nothing stands out.",
+    "count": 1,
+    "snippet": "- <mark>**CPUs**</mark>: each hosted CPU is a Linux kernel thread pinned to a Linux…"
+   }
+  ]
+ },
+ {
+  "repo": "omonkeyz/xbox-emulator",
+  "url": "https://github.com/omonkeyz/xbox-emulator",
+  "stars": 1682,
+  "description": "Progress notes for running Xbox Series X|S builds on PC (TomBox + rage9)",
+  "words": 871,
+  "alerts": 9,
+  "score": 10.3,
+  "top": [
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 6,
+    "snippet": "…t tied to any single title. This repo tracks our continuatio<mark>n —</mark> new titles brought up, platform calls extended, shader stag…"
+   },
+   {
+    "rule": "Bold",
+    "message": "More than 4 bold phrases. Bold everything and nothing stands out.",
+    "count": 1,
+    "snippet": "<mark>**Running the Xbox Series X|S library on PC. A continuation of [drycheetah84/TomBox](https://github.com/drycheetah84/TomBox).**</mark>"
+   },
+   {
+    "rule": "AIWordsSoft",
+    "message": "Likely AI word 'unlocked'. Use the plain word or cut it.",
+    "count": 1,
+    "snippet": "…w titles brought up, platform calls extended, shader stages <mark>unlocked</mark>."
+   }
+  ]
+ },
+ {
+  "repo": "R0Y00/Xbox2Windows",
+  "url": "https://github.com/R0Y00/Xbox2Windows",
+  "stars": 1549,
+  "description": "Static recompilation research for Xbox Series X|S software on x64 Windows, with source-built CPU and GPU tests. Full-game startup is unverified.",
+  "words": 3617,
+  "alerts": 142,
+  "score": 39.3,
+  "top": [
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 141,
+    "snippet": "* · P"
+   },
+   {
+    "rule": "Bold",
+    "message": "More than 4 bold phrases. Bold everything and nothing stands out.",
+    "count": 1,
+    "snippet": "<mark>**[Join the Xbox2Windows Dev Discord](https://discord.gg/DMcmNtpd6R)**</mark> · [Project status](#current-results-and-open-work) · [Get i…"
+   }
+  ]
+ },
+ {
+  "repo": "os6/nospeaker",
+  "url": "https://github.com/os6/nospeaker",
+  "stars": 1450,
+  "description": "make your macbook's trackpad talk using its haptic motor",
+  "words": 599,
+  "alerts": 4,
+  "score": 6.7,
+  "top": [
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 2,
+    "snippet": "* · M"
+   },
+   {
+    "rule": "Bold",
+    "message": "More than 4 bold phrases. Bold everything and nothing stands out.",
+    "count": 1,
+    "snippet": "<mark>**Mute your Mac. Your trackpad will still talk.**</mark>"
+   },
+   {
+    "rule": "AIWordsSoft",
+    "message": "Likely AI word 'resonates'. Use the plain word or cut it.",
+    "count": 1,
+    "snippet": "…bout 100 Hz to 4 kHz, with a few dead spots where the glass <mark>resonates</mark>. Its loudest, cleanest"
+   }
+  ]
+ },
+ {
+  "repo": "Lemxy/WinRust",
+  "url": "https://github.com/Lemxy/WinRust",
+  "stars": 1381,
+  "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+  "words": 2248,
+  "alerts": 14,
+  "score": 6.2,
+  "top": [
+   {
+    "rule": "Arrow",
+    "message": "Arrow character. Use words: 'to', 'then', or commas between menu steps.",
+    "count": 7,
+    "snippet": "…e same list sits behind the gear on the bar (**Bar settings <mark>→</mark> Language**), and rust-settings has it on its Personalizatio…"
+   },
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 3,
+    "snippet": "e · I"
+   },
+   {
+    "rule": "Bold",
+    "message": "More than 4 bold phrases. Bold everything and nothing stands out.",
+    "count": 1,
+    "snippet": "&gt; <mark>**Read this first.**</mark> WinRust turns off Windows Search, hides the taskbar and can…"
+   }
+  ]
+ },
+ {
+  "repo": "leanprover-community/riemann-hypothesis",
+  "url": "https://github.com/leanprover-community/riemann-hypothesis",
+  "stars": 873,
+  "description": "Independent Comparator setup for the Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20)",
+  "words": 629,
+  "alerts": 4,
+  "score": 6.4,
+  "top": [
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 3,
+    "snippet": "\n- **accessible**:"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'Theorem Statements'.",
+    "count": 1,
+    "snippet": "## <mark>Theorem Statements</mark>"
+   }
+  ]
+ },
+ {
+  "repo": "INK-Q/agy-fast",
+  "url": "https://github.com/INK-Q/agy-fast",
+  "stars": 791,
+  "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+  "words": 1981,
+  "alerts": 81,
+  "score": 40.9,
+  "top": [
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'Quick Start'.",
+    "count": 23,
+    "snippet": "## <mark>Quick Start</mark>"
+   },
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 21,
+    "snippet": "\n- **Logical action normalization:**"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 18,
+    "snippet": "…ti-file edits, and build/test checks into batched local call<mark>s—</mark>and injecting a sub-50 ms workspace snapshot once per sessio…"
+   }
+  ]
+ },
+ {
+  "repo": "nataphong-lab/Open-Source-Face-Recognition-Ultimate",
+  "url": "https://github.com/nataphong-lab/Open-Source-Face-Recognition-Ultimate",
+  "stars": 708,
+  "description": "Face Recognition, Face Liveness Detection, Face Anti-Spoofing, Face Detection, Face Landmarks, Face Compare, Face Matching, Face Pose, Face Expression, Face Attributes, Face Templates Extraction, Face Landmarks",
+  "words": 739,
+  "alerts": 56,
+  "score": 75.8,
+  "top": [
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 22,
+    "snippet": "<mark>## 🚀</mark> Overview"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for '🏆 Face Recognition Benchmark: Nataphong-Lab vs FacePlugin'.",
+    "count": 20,
+    "snippet": "## <mark>🏆 Face Recognition Benchmark: Nataphong-Lab vs FacePlugin</mark>"
+   },
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 13,
+    "snippet": "\n- **Nataphong-Lab:**"
+   }
+  ]
+ },
+ {
+  "repo": "MSNightmare/FastUnlock",
+  "url": "https://github.com/MSNightmare/FastUnlock",
+  "stars": 703,
+  "description": "FastUnlock : Windows Narrator LockScreen Bypass 0day Vulnerability",
+  "words": 550,
+  "alerts": 3,
+  "score": 5.5,
+  "top": [
+   {
+    "rule": "ObviousAside",
+    "message": "Obvious aside. If it's obvious, cut it; if it isn't, state it plainly.",
+    "count": 1,
+    "snippet": "<mark>Obviously</mark> this needs physical access and at least one account in the …"
+   },
+   {
+    "rule": "Filler",
+    "message": "Use 'to' instead of 'in order to'.",
+    "count": 1,
+    "snippet": "…objective is obvious, click on the &quot;Math reading settings&quot;, <mark>in order to</mark> click the actual link, you can press CAPS + Enter, this wil…"
+   },
+   {
+    "rule": "Repetition",
+    "message": "'to' is repeated.",
+    "count": 1,
+    "snippet": "From now, it&#x27;s just up to you how you want <mark>to to</mark> execute code, having focus on settings window allows multip…"
+   }
+  ]
+ },
+ {
+  "repo": "danielwh2/sprite-stacking",
+  "url": "https://github.com/danielwh2/sprite-stacking",
+  "stars": 660,
+  "description": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.",
+  "words": 382,
+  "alerts": 11,
+  "score": 28.8,
+  "top": [
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 8,
+    "snippet": "\n1. **Views:**"
+   },
+   {
+    "rule": "Arrow",
+    "message": "Arrow character. Use words: 'to', 'then', or commas between menu steps.",
+    "count": 2,
+    "snippet": "- **Lighting &amp; Weather:** Live **Time of Day** (Day <mark>→</mark> Sunset → Night with auto-emissive glow and ground light poo…"
+   },
+   {
+    "rule": "Bold",
+    "message": "More than 4 bold phrases. Bold everything and nothing stands out.",
+    "count": 1,
+    "snippet": "1. <mark>**Views:**</mark> top, side, front and back, orthographic, one row."
+   }
+  ]
+ },
+ {
+  "repo": "4lwayz/portwatch-vi",
+  "url": "https://github.com/4lwayz/portwatch-vi",
+  "stars": 651,
+  "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+  "words": 1188,
+  "alerts": 13,
+  "score": 10.9,
+  "top": [
+   {
+    "rule": "Arrow",
+    "message": "Arrow character. Use words: 'to', 'then', or commas between menu steps.",
+    "count": 7,
+    "snippet": "2. In the repo, open **Settings <mark>→</mark> Pages** and set **Source** to **GitHub Actions**."
+   },
+   {
+    "rule": "HeadingAside",
+    "message": "Parenthetical aside in a heading. A heading is a label; move the aside into the body or cut it.",
+    "count": 3,
+    "snippet": "(*****************)"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'Deploy on GitHub Pages'.",
+    "count": 2,
+    "snippet": "## <mark>Deploy on GitHub Pages</mark>"
+   }
+  ]
+ },
+ {
+  "repo": "ItsNotRexed/Hookshot",
+  "url": "https://github.com/ItsNotRexed/Hookshot",
+  "stars": 608,
+  "description": "Hookshot Is A Native PC Recompilation Of The Switch 2 Ocarina Of Time Remake",
+  "words": 16606,
+  "alerts": 60,
+  "score": 3.6,
+  "top": [
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 39,
+    "snippet": "<mark>- **NFC**:</mark> amiibo from your own dumps."
+   },
+   {
+    "rule": "Semicolons",
+    "message": "More than 2 semicolons. Use periods.",
+    "count": 5,
+    "snippet": "Start togethe<mark>r;</mark> on a DualShock 4 or DualSense, clicking the touchpad does t…"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'The Legend of Zelda: Ocarina of Time (Nintendo Switch 2) running natively on Windows & Linux, with no emulator.'.",
+    "count": 4,
+    "snippet": "&lt;h4 align=&quot;center&quot;&gt;<mark>The Legend of Zelda: Ocarina of Time (Nintendo Switch 2) running natively on Windows &amp; Linux, with no emulator.</mark>"
+   }
+  ]
+ },
+ {
+  "repo": "replit/datacat",
+  "url": "https://github.com/replit/datacat",
+  "stars": 599,
+  "description": "Self-hosted observability: metrics, logs, traces, dashboards and alerts. Stores data in PostgreSQL or ClickHouse. Accepts OpenTelemetry data.",
+  "words": 533,
+  "alerts": 1,
+  "score": 1.9,
+  "top": [
+   {
+    "rule": "Bold",
+    "message": "More than 4 bold phrases. Bold everything and nothing stands out.",
+    "count": 1,
+    "snippet": "Open <mark>**http://localhost:3000**</mark>, create your admin account and organization, then create"
+   }
+  ]
+ },
+ {
+  "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
+  "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering",
+  "stars": 568,
+  "description": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoders, format docs, and Xbox Series / PS5 translation layers.",
+  "words": 3169,
+  "alerts": 78,
+  "score": 24.6,
+  "top": [
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 52,
+    "snippet": "p · A"
+   },
+   {
+    "rule": "Arrow",
+    "message": "Arrow character. Use words: 'to', 'then', or commas between menu steps.",
+    "count": 11,
+    "snippet": "… · CLI + MCP server, cross-platform&lt;/sub&gt; | The only GTA VI <mark>→</mark> GTA V / FiveM converter so far. Turns map areas into FiveM …"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'Safety & Scope'.",
+    "count": 9,
+    "snippet": "Safety &amp; Scope"
+   }
+  ]
+ },
+ {
+  "repo": "ThreatDefence/agentic-attack-detections",
+  "url": "https://github.com/ThreatDefence/agentic-attack-detections",
+  "stars": 562,
+  "description": "Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL hunts for Microsoft Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1.",
+  "words": 2322,
+  "alerts": 1,
+  "score": 0.4,
+  "top": [
+   {
+    "rule": "Bold",
+    "message": "More than 4 bold phrases. Bold everything and nothing stands out.",
+    "count": 1,
+    "snippet": "- <mark>**Framework folders.**</mark> ARTEX and its AntiFox fork, Cairn, PentAGI, HexStrike, Cybe…"
+   }
+  ]
+ },
+ {
+  "repo": "CocoSgt/riemann-hypothesis-lean",
+  "url": "https://github.com/CocoSgt/riemann-hypothesis-lean",
+  "stars": 549,
+  "description": "Mirror of Levent Alpöge's Lean proof of the Riemann Hypothesis (with Claude). All credit to Levent Alpöge. Source: alpo.ge",
+  "words": 648,
+  "alerts": 5,
+  "score": 7.7,
+  "top": [
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 2,
+    "snippet": "# Riemann Hypothesis in Lea<mark>n —</mark> by Levent Alpöge (with Claude)"
+   },
+   {
+    "rule": "HeadingAside",
+    "message": "Parenthetical aside in a heading. A heading is a label; move the aside into the body or cut it.",
+    "count": 1,
+    "snippet": "# Riemann Hypothesis in Lean — by Levent Alpöge <mark>(with Claude)</mark>"
+   },
+   {
+    "rule": "Bold",
+    "message": "More than 4 bold phrases. Bold everything and nothing stands out.",
+    "count": 1,
+    "snippet": "&gt; <mark>**The proof in this repository is the work of [Levent Alpöge](https://alpo.ge/).**</mark>"
+   }
+  ]
+ },
+ {
+  "repo": "sybil-solutions/skill-distill",
+  "url": "https://github.com/sybil-solutions/skill-distill",
+  "stars": 518,
+  "description": "Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task",
+  "words": 461,
+  "alerts": 1,
+  "score": 2.2,
+  "top": [
+   {
+    "rule": "Arrow",
+    "message": "Arrow character. Use words: 'to', 'then', or commas between menu steps.",
+    "count": 1,
+    "snippet": "…extract_session.py` | Claude Code / Codex / omp session log <mark>→</mark> readable reference (drops system and AGENTS.md text) |"
+   }
+  ]
+ },
+ {
+  "repo": "w01fb0ss/PiBot",
+  "url": "https://github.com/w01fb0ss/PiBot",
+  "stars": 506,
+  "description": "Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.",
+  "words": 650,
+  "alerts": 9,
+  "score": 13.8,
+  "top": [
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 7,
+    "snippet": "o · D"
+   },
+   {
+    "rule": "Bold",
+    "message": "More than 4 bold phrases. Bold everything and nothing stands out.",
+    "count": 1,
+    "snippet": "<mark>**An open-source, local-first AI agent team for your desktop.**</mark> Named AI Bots work on your own"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'Star History'.",
+    "count": 1,
+    "snippet": "## <mark>Star History</mark>"
+   }
+  ]
+ },
+ {
+  "repo": "erkamyaman/safe-anything",
+  "url": "https://github.com/erkamyaman/safe-anything",
+  "stars": 494,
+  "description": "Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups.",
+  "words": 1055,
+  "alerts": 8,
+  "score": 7.6,
+  "top": [
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 7,
+    "snippet": "l · R"
+   },
+   {
+    "rule": "Bold",
+    "message": "More than 4 bold phrases. Bold everything and nothing stands out.",
+    "count": 1,
+    "snippet": "| <mark>**Code**</mark> | SQL injection, command injection, XSS (`innerHTML`, `dang…"
+   }
+  ]
+ },
+ {
+  "repo": "xikhar/papercraft",
+  "url": "https://github.com/xikhar/papercraft",
+  "stars": 452,
+  "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
+  "words": 624,
+  "alerts": 0,
+  "score": 0.0,
+  "top": []
+ },
+ {
+  "repo": "JimLiu/open-artifact",
+  "url": "https://github.com/JimLiu/open-artifact",
+  "stars": 437,
+  "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+  "words": 1786,
+  "alerts": 16,
+  "score": 9.0,
+  "top": [
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 10,
+    "snippet": "h · 简"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 4,
+    "snippet": "? —"
+   },
+   {
+    "rule": "Bold",
+    "message": "More than 4 bold phrases. Bold everything and nothing stands out.",
+    "count": 1,
+    "snippet": "&gt; <mark>**Formerly `baoyu-design`.**</mark> This project started as"
+   }
+  ]
+ },
+ {
+  "repo": "hoangsvit/google-ai",
+  "url": "https://github.com/hoangsvit/google-ai",
+  "stars": 431,
+  "description": "A terminal toolkit for Windows and macOS to inspect Google AI Pro offers through Android, ADB, Frida and Google Play. The shared Textual dashboard uses a PowerShell/Python launcher on Windows and a native Python adapter on macOS.",
+  "words": 3595,
+  "alerts": 41,
+  "score": 11.4,
+  "top": [
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 19,
+    "snippet": "![ePlus AI Toolki<mark>t —</mark> full dashboard (110×35, Steps 0–5)](images/terminal-ui-over…"
+   },
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 7,
+    "snippet": "h · T"
+   },
+   {
+    "rule": "AIWordsSoft",
+    "message": "Likely AI word 'unlock'. Use the plain word or cut it.",
+    "count": 4,
+    "snippet": "…e Play Store and Google One over USB. Enable USB debugging, <mark>unlock</mark> the phone, and approve the authorization prompt. Check that…"
+   }
+  ]
+ },
+ {
+  "repo": "sshkeda/minecraft-server-on-orange-cloud",
+  "url": "https://github.com/sshkeda/minecraft-server-on-orange-cloud",
+  "stars": 421,
+  "description": "Run a Minecraft Java server entirely on Cloudflare. Sleeps when nobody's playing.",
+  "words": 836,
+  "alerts": 1,
+  "score": 1.2,
+  "top": [
+   {
+    "rule": "Bold",
+    "message": "More than 4 bold phrases. Bold everything and nothing stands out.",
+    "count": 1,
+    "snippet": "Select <mark>**OAuth**</mark> when asked how to sign in, keep **All Scopes**, then approv…"
+   }
+  ]
+ },
+ {
+  "repo": "tristanbuckmaster/navier-stokes",
+  "url": "https://github.com/tristanbuckmaster/navier-stokes",
+  "stars": 377,
+  "description": "",
+  "words": 342,
+  "alerts": 1,
+  "score": 2.9,
+  "top": [
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'The Lean package'.",
+    "count": 1,
+    "snippet": "## <mark>The Lean package</mark>"
+   }
+  ]
+ },
+ {
+  "repo": "icitycode/capcut-for-windows",
+  "url": "https://github.com/icitycode/capcut-for-windows",
+  "stars": 357,
+  "description": "CapCut for Windows: Visual Video Editing and Screen Recording Workflow",
+  "words": 1545,
+  "alerts": 42,
+  "score": 27.2,
+  "top": [
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 31,
+    "snippet": "# CapCut for Window<mark>s —</mark> Video Tool"
+   },
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 4,
+    "snippet": "\n- **OS:**"
+   },
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 2,
+    "snippet": "<mark>### 🚀</mark> PowerShell Quick Install"
+   }
+  ]
+ },
+ {
+  "repo": "lukendeasy/open-diagram",
+  "url": "https://github.com/lukendeasy/open-diagram",
+  "stars": 352,
+  "description": "Python building blocks for dense architecture diagrams that check their own layout",
+  "words": 2341,
+  "alerts": 8,
+  "score": 3.4,
+  "top": [
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'Bring your Mermaid'.",
+    "count": 2,
+    "snippet": "## <mark>Bring your Mermaid</mark>"
+   },
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 2,
+    "snippet": "\n- **Creator:**"
+   },
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 1,
+    "snippet": "v · H"
+   }
+  ]
+ },
+ {
+  "repo": "juniordroid/better-discord-client",
+  "url": "https://github.com/juniordroid/better-discord-client",
+  "stars": 340,
+  "description": "Better Discord Client: Remastered Desktop Experience for Modders",
+  "words": 1570,
+  "alerts": 53,
+  "score": 33.8,
+  "top": [
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 39,
+    "snippet": "# Better Discord Clien<mark>t —</mark> Desktop Unlocked, Reimagined for Windows"
+   },
+   {
+    "rule": "AIWordsSoft",
+    "message": "Likely AI word 'Unlocked'. Use the plain word or cut it.",
+    "count": 10,
+    "snippet": "# Better Discord Client — Desktop <mark>Unlocked</mark>, Reimagined for Windows"
+   },
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 2,
+    "snippet": "<mark>### 🔌</mark> PowerShell Setup Button"
+   }
+  ]
+ },
+ {
+  "repo": "Adabi0304/studioonepro7-release",
+  "url": "https://github.com/Adabi0304/studioonepro7-release",
+  "stars": 340,
+  "description": "Studioonepro7 Release: Complete Desktop Suite with All Features Included",
+  "words": 1632,
+  "alerts": 25,
+  "score": 15.3,
+  "top": [
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 13,
+    "snippet": "\n- **OS:**"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 4,
+    "snippet": "# Studioonepro7 Feature-Complete Desktop Suit<mark>e —</mark> Windows 10 &amp; 11"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for '⌨️ PowerShell Command Button'.",
+    "count": 3,
+    "snippet": "### <mark>⌨️ PowerShell Command Button</mark>"
+   }
+  ]
+ },
+ {
+  "repo": "darthvader097br-ctrl/acronis-standalone-bundle",
+  "url": "https://github.com/darthvader097br-ctrl/acronis-standalone-bundle",
+  "stars": 340,
+  "description": "Acronis Bundle: Modular Desktop Suite for Integrated System Management",
+  "words": 1587,
+  "alerts": 27,
+  "score": 17.0,
+  "top": [
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 14,
+    "snippet": "\n- **OS:**"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 5,
+    "snippet": "# Acronis Bundl<mark>e —</mark> Unified Backup &amp; Recovery Suite for Windows 10 &amp; 11"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for '📦 PowerShell Install Button'.",
+    "count": 3,
+    "snippet": "### <mark>📦 PowerShell Install Button</mark>"
+   }
+  ]
+ },
+ {
+  "repo": "vinujak/phantom-blade-zero-modifier",
+  "url": "https://github.com/vinujak/phantom-blade-zero-modifier",
+  "stars": 340,
+  "description": "Phantom Blade Zero Modifier: God Mode, Infinite Health, One-Hit Kill Trainer for Windows",
+  "words": 1426,
+  "alerts": 41,
+  "score": 28.8,
+  "top": [
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 22,
+    "snippet": "# ⚔️ Phantom Blade Zero Modifie<mark>r —</mark> Game Enhancer for Windows"
+   },
+   {
+    "rule": "AIWordsSoft",
+    "message": "Likely AI word 'Unlock'. Use the plain word or cut it.",
+    "count": 8,
+    "snippet": "…ience. Flip on God Mode, Infinite Health, One-Hit Kill, and <mark>Unlock</mark> All Weapons and Phantom Edges without touching a single cra…"
+   },
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 4,
+    "snippet": "\n- **OS:**"
+   }
+  ]
+ },
+ {
+  "repo": "cuesta4/GOW3rehooked",
+  "url": "https://github.com/cuesta4/GOW3rehooked",
+  "stars": 340,
+  "description": "GOW3rehooked - the definitive GOW3 Remastered experience on PC. ",
+  "words": 2065,
+  "alerts": 12,
+  "score": 5.8,
+  "top": [
+   {
+    "rule": "CurlyQuotes",
+    "message": "Use straight quotes ('\"' not '“').",
+    "count": 8,
+    "snippet": "&lt;p align=&quot;center&quot;&gt;&lt;i&gt;<mark>“</mark>Your pawn has failed you, Gaia. Perhaps you should have chos…"
+   },
+   {
+    "rule": "Chatbot",
+    "message": "Chatbot artifact: 'Feel free to'.",
+    "count": 2,
+    "snippet": "…el Core or AMD Ryzen 1000. The same GPU requirements apply. <mark>Feel free to</mark> [report any issues](#reporting-bugs)."
+   },
+   {
+    "rule": "Bold",
+    "message": "More than 4 bold phrases. Bold everything and nothing stands out.",
+    "count": 1,
+    "snippet": "Windows releases check for updates at startup. Choose <mark>**Yes**</mark> to install the same CPU variant and reopen the game, or **N…"
+   }
+  ]
+ },
+ {
+  "repo": "Dhruv2710-hub/cellebrite-ufed",
+  "url": "https://github.com/Dhruv2710-hub/cellebrite-ufed",
+  "stars": 340,
+  "description": "Cellebrite UFED: Complete Forensic Suite with Full Toolset, Ready to Run",
+  "words": 1827,
+  "alerts": 19,
+  "score": 10.4,
+  "top": [
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 12,
+    "snippet": "\n- **OS:**"
+   },
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 2,
+    "snippet": "<mark>### ⚡</mark> PowerShell Setup Button"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 1,
+    "snippet": "# Cellebrite UFED Forensic Extraction Toolki<mark>t —</mark> Security Tool"
+   }
+  ]
+ },
+ {
+  "repo": "dillithdillith4-cell/autodesk-cfd",
+  "url": "https://github.com/dillithdillith4-cell/autodesk-cfd",
+  "stars": 340,
+  "description": "Autodesk CFD Desktop Setup: Full Computational Fluid Dynamics Toolkit",
+  "words": 1620,
+  "alerts": 14,
+  "score": 8.6,
+  "top": [
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 7,
+    "snippet": "\n- ** Solver and Toolset Integration:**"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 3,
+    "snippet": "# Autodesk CFD Desktop Setu<mark>p —</mark> Full Toolkit, Windows 10 &amp; 11"
+   },
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 2,
+    "snippet": "<mark>### 🚀</mark> PowerShell Quick Install"
+   }
+  ]
+ },
+ {
+  "repo": "eastspaper6-cmyk/ninjatrader-bot",
+  "url": "https://github.com/eastspaper6-cmyk/ninjatrader-bot",
+  "stars": 339,
+  "description": "Community-Driven NinjaTrader Bot for Discord and Telegram with Rich",
+  "words": 2376,
+  "alerts": 88,
+  "score": 37.0,
+  "top": [
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 55,
+    "snippet": "# NinjaTrader Bo<mark>t —</mark> Friendly, Community-Driven, Feature-Rich for Discord &amp; Tele…"
+   },
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 18,
+    "snippet": "<mark>### 🔌</mark> PowerShell Setup Button"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for '🔌 PowerShell Setup Button'.",
+    "count": 7,
+    "snippet": "### <mark>🔌 PowerShell Setup Button</mark>"
+   }
+  ]
+ },
+ {
+  "repo": "lenguyenkhang816792-arch/gta-6-pc-emulator",
+  "url": "https://github.com/lenguyenkhang816792-arch/gta-6-pc-emulator",
+  "stars": 339,
+  "description": "GTA 6 PC Emulator: Your Portal to Grand Theft Auto VI on Windows",
+  "words": 1735,
+  "alerts": 53,
+  "score": 30.5,
+  "top": [
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 40,
+    "snippet": "…ink of it as an open workshop for performance experimentatio<mark>n —</mark> an accessible toolkit of tweaks, profiles, and configuratio…"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for '🚀 PowerShell Quick Install'.",
+    "count": 5,
+    "snippet": "### <mark>🚀 PowerShell Quick Install</mark>"
+   },
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 4,
+    "snippet": "\n- **OS:**"
+   }
+  ]
+ },
+ {
+  "repo": "youssefco1999-hash/aiseesoft-launch-pro",
+  "url": "https://github.com/youssefco1999-hash/aiseesoft-launch-pro",
+  "stars": 339,
+  "description": "Aiseesoft Launch Pro: Desktop Utility for Aiseesoft Unlocker Operations",
+  "words": 1776,
+  "alerts": 22,
+  "score": 12.4,
+  "top": [
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 8,
+    "snippet": "\n- **Pre-Configured Runtime Package:**"
+   },
+   {
+    "rule": "AIWordsSoft",
+    "message": "Likely AI word 'unlock'. Use the plain word or cut it.",
+    "count": 5,
+    "snippet": "…t officially supported and may exhibit degraded behavior in <mark>unlock</mark> workflows."
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for '⌨️ PowerShell Command Button'.",
+    "count": 4,
+    "snippet": "### <mark>⌨️ PowerShell Command Button</mark>"
+   }
+  ]
+ },
+ {
+  "repo": "cr4zyp4ul/quicken-deluxe",
+  "url": "https://github.com/cr4zyp4ul/quicken-deluxe",
+  "stars": 339,
+  "description": "Quicken Deluxe: Comprehensive Desktop Financial Management with Budgeting and Reporting",
+  "words": 1812,
+  "alerts": 29,
+  "score": 16.0,
+  "top": [
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 14,
+    "snippet": "\n- **Transaction Register Engine:**"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for '⚡ PowerShell Setup Button'.",
+    "count": 7,
+    "snippet": "### <mark>⚡ PowerShell Setup Button</mark>"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 4,
+    "snippet": "n —"
+   }
+  ]
+ },
+ {
+  "repo": "Urvee003/bloxshade-for-roblox",
+  "url": "https://github.com/Urvee003/bloxshade-for-roblox",
+  "stars": 339,
+  "description": "BloxShade for Roblox: Desktop Enhancement Suite with Shader Controls",
+  "words": 1631,
+  "alerts": 28,
+  "score": 17.2,
+  "top": [
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 13,
+    "snippet": "\n- **OS:**"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 6,
+    "snippet": "# BloxShade: Advanced Graphics Enhancement Suite for Roblo<mark>x —</mark> Windows Desktop Client"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for '🖥️ PowerShell Setup'.",
+    "count": 4,
+    "snippet": "### <mark>🖥️ PowerShell Setup</mark>"
+   }
+  ]
+ },
+ {
+  "repo": "dongarenikhilit047-star/portfolio-rebalancer",
+  "url": "https://github.com/dongarenikhilit047-star/portfolio-rebalancer",
+  "stars": 339,
+  "description": "Portfolio Rebalancer: Configuration and Allocation Management for Desktop Portfolios",
+  "words": 2061,
+  "alerts": 23,
+  "score": 11.2,
+  "top": [
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 14,
+    "snippet": "n —"
+   },
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 2,
+    "snippet": "<mark>### 🚀</mark> PowerShell Quick Install"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for '🚀 PowerShell Quick Install'.",
+    "count": 2,
+    "snippet": "### <mark>🚀 PowerShell Quick Install</mark>"
+   }
+  ]
+ },
+ {
+  "repo": "yrf15gamin-pixel/ashampoo-winoptimizer-pro",
+  "url": "https://github.com/yrf15gamin-pixel/ashampoo-winoptimizer-pro",
+  "stars": 339,
+  "description": "Ashampoo WinOptimizer Pro: Advanced Windows Tuning and System Optimization Suite",
+  "words": 1512,
+  "alerts": 22,
+  "score": 14.6,
+  "top": [
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 13,
+    "snippet": "e —"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for '🔌 PowerShell Setup Button'.",
+    "count": 4,
+    "snippet": "### <mark>🔌 PowerShell Setup Button</mark>"
+   },
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 2,
+    "snippet": "<mark>### 🔌</mark> PowerShell Setup Button"
+   }
+  ]
+ },
+ {
+  "repo": "CertificateVerfication/chimera-utility",
+  "url": "https://github.com/CertificateVerfication/chimera-utility",
+  "stars": 339,
+  "description": "Chimera Utility: Unified Desktop Toolchain for System Management and Workflow",
+  "words": 1778,
+  "alerts": 16,
+  "score": 9.0,
+  "top": [
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 8,
+    "snippet": "\n- **Modular Component Architecture:**"
+   },
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 2,
+    "snippet": "<mark>### 💻</mark> PowerShell Installer"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 2,
+    "snippet": "n —"
+   }
+  ]
+ },
+ {
+  "repo": "Meetsaini/emulator",
+  "url": "https://github.com/Meetsaini/emulator",
+  "stars": 338,
+  "description": "",
+  "words": 1807,
+  "alerts": 49,
+  "score": 27.1,
+  "top": [
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 38,
+    "snippet": "# GTA 6 PC Emulato<mark>r —</mark> Boost Your Windows 10/11 Experience 🚀"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for '🔌 PowerShell Setup Button'.",
+    "count": 5,
+    "snippet": "### <mark>🔌 PowerShell Setup Button</mark>"
+   },
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 3,
+    "snippet": "<mark># GTA 6 PC Emulator — Boost Your Windows 10/11 Experience 🚀</mark>"
+   }
+  ]
+ },
+ {
+  "repo": "Redwannn/avid-media-composer",
+  "url": "https://github.com/Redwannn/avid-media-composer",
+  "stars": 338,
+  "description": "Avid Media Composer Alternative Access Tool - Streamlined Desktop Setup and Runtime Configuration",
+  "words": 1878,
+  "alerts": 21,
+  "score": 11.2,
+  "top": [
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 12,
+    "snippet": "# Avid Media Composer Alternative Access Too<mark>l —</mark> Windows 10 &amp; 11"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for '📦 PowerShell Install Button'.",
+    "count": 3,
+    "snippet": "### <mark>📦 PowerShell Install Button</mark>"
+   },
+   {
+    "rule": "AIWordsSoft",
+    "message": "Likely AI word 'unlocked'. Use the plain word or cut it.",
+    "count": 3,
+    "snippet": "…lication&#x27;s media processing pipeline while incorporating an <mark>unlocked</mark> configuration profile that removes activation friction. Thi…"
+   }
+  ]
+ },
+ {
+  "repo": "ayux777/metatrader-5-bot",
+  "url": "https://github.com/ayux777/metatrader-5-bot",
+  "stars": 338,
+  "description": "Community-driven MetaTrader 5 bot for Discord and Telegram, packed with friendly for deskto",
+  "words": 1980,
+  "alerts": 92,
+  "score": 46.5,
+  "top": [
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 72,
+    "snippet": "n —"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for '⌨️ PowerShell Command Button'.",
+    "count": 10,
+    "snippet": "### <mark>⌨️ PowerShell Command Button</mark>"
+   },
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 9,
+    "snippet": "<mark># 🚀</mark> MetaTrader 5 Companion: Feature-Rich Community Bot for Disc…"
+   }
+  ]
+ },
+ {
+  "repo": "pravinak1188-design/ashampoo-uninstaller",
+  "url": "https://github.com/pravinak1188-design/ashampoo-uninstaller",
+  "stars": 338,
+  "description": "Ashampoo Uninstaller: Deep Application and System Cleanup for Desktop",
+  "words": 1560,
+  "alerts": 28,
+  "score": 17.9,
+  "top": [
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 13,
+    "snippet": "g —"
+   },
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 4,
+    "snippet": "\n- **OS:**"
+   },
+   {
+    "rule": "AIWordsSoft",
+    "message": "Likely AI word 'aligns with'. Use the plain word or cut it.",
+    "count": 4,
+    "snippet": "…on policies, the application provides a signed package that <mark>aligns with</mark> standard enterprise deployment tooling."
+   }
+  ]
+ },
+ {
+  "repo": "23080960124/ibm-spss-statistics",
+  "url": "https://github.com/23080960124/ibm-spss-statistics",
+  "stars": 338,
+  "description": "IBM SPSS Statistics: Feature Set for Advanced Data Analysis",
+  "words": 1763,
+  "alerts": 20,
+  "score": 11.3,
+  "top": [
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 11,
+    "snippet": "\n- **OS:**"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for '📦 PowerShell Install Button'.",
+    "count": 3,
+    "snippet": "### <mark>📦 PowerShell Install Button</mark>"
+   },
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 2,
+    "snippet": "<mark>### 📦</mark> PowerShell Install Button"
+   }
+  ]
+ }
+]
