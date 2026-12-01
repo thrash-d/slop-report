@@ -1,0 +1,1421 @@
+[
+ {
+  "repo": "trustno1-coder/VIctory-NVIDIA",
+  "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+  "stars": 11014,
+  "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
+  "words": 46481,
+  "alerts": 88,
+  "score": 1.9,
+  "top": [
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 58,
+    "snippet": "<mark>- **F1 menu, FRAME GEN TYPE**:</mark> AUTO (DLSS where the card has it, else FSR 3),"
+   },
+   {
+    "rule": "ObviousAside",
+    "message": "Obvious aside. If it's obvious, cut it; if it isn't, state it plainly.",
+    "count": 10,
+    "snippet": "…locate upload buffer&#x27; at the first ray-traced frame. | None <mark>worth noting</mark>; 0 risks that crash. |"
+   },
+   {
+    "rule": "Arrow",
+    "message": "Arrow character. Use words: 'to', 'then', or commas between menu steps.",
+    "count": 5,
+    "snippet": "1. Steam, **Games <mark>→</mark> Add a Non-Steam Game → Browse** → your `victory.exe`"
+   }
+  ]
+ },
+ {
+  "repo": "alesha-pro/llm.asm",
+  "url": "https://github.com/alesha-pro/llm.asm",
+  "stars": 4279,
+  "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+  "words": 711,
+  "alerts": 44,
+  "score": 61.9,
+  "top": [
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 20,
+    "snippet": "s · B"
+   },
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 16,
+    "snippet": "\n- **01 · Qwen3 Inference (`15.1 KB`):**"
+   },
+   {
+    "rule": "Arrow",
+    "message": "Arrow character. Use words: 'to', 'then', or commas between menu steps.",
+    "count": 6,
+    "snippet": "…uild/asm-llm -m models/qwen3-0.6b-q8_0.asmbin --chat -t 16` <mark>→</mark> [01-qwen3-inference/README.md](01-qwen3-inference/README.md…"
+   }
+  ]
+ },
+ {
+  "repo": "nexu-io/opengame",
+  "url": "https://github.com/nexu-io/opengame",
+  "stars": 4209,
+  "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+  "words": 3319,
+  "alerts": 120,
+  "score": 36.2,
+  "top": [
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 24,
+    "snippet": "e · S"
+   },
+   {
+    "rule": "Arrow",
+    "message": "Arrow character. Use words: 'to', 'then', or commas between menu steps.",
+    "count": 23,
+    "snippet": "- 💰 **Ship Your First $100K Game: Create <mark>→</mark> Verify → Monetize.** Automated logic checks, balance simula…"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for '⚡ Quick Start'.",
+    "count": 22,
+    "snippet": "## <mark>⚡ Quick Start</mark>"
+   }
+  ]
+ },
+ {
+  "repo": "fxceless/victory-fork",
+  "url": "https://github.com/fxceless/victory-fork",
+  "stars": 3392,
+  "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
+  "words": 2734,
+  "alerts": 10,
+  "score": 3.7,
+  "top": [
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 9,
+    "snippet": "<mark>- **The intro video without flicker**:</mark> its frames came out of order."
+   },
+   {
+    "rule": "Bold",
+    "message": "More than 4 bold phrases. Bold everything and nothing stands out.",
+    "count": 1,
+    "snippet": "<mark>**Why.**</mark> On the PC this fork was developed on (GeForce RTX 4070, 32 …"
+   }
+  ]
+ },
+ {
+  "repo": "gary23w/f-ck_data_brokers",
+  "url": "https://github.com/gary23w/f-ck_data_brokers",
+  "stars": 3363,
+  "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+  "words": 2826,
+  "alerts": 4,
+  "score": 1.4,
+  "top": [
+   {
+    "rule": "Throat",
+    "message": "Throat-clearing: 'In the world of'. Delete it.",
+    "count": 1,
+    "snippet": "All I want to do is help people. <mark>In the world of</mark> AI, that has become next to impossible. From where I sit, d…"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'The platinum option: let Agent Garrett do it'.",
+    "count": 1,
+    "snippet": "## <mark>The platinum option: let Agent Garrett do it</mark>"
+   },
+   {
+    "rule": "Bold",
+    "message": "More than 4 bold phrases. Bold everything and nothing stands out.",
+    "count": 1,
+    "snippet": "<mark>**Persistence is guaranteed.**</mark> Agent Garrett does not get bored, does not get tired and do…"
+   }
+  ]
+ },
+ {
+  "repo": "Leaf82770/windows-mica-backdrop-customizer",
+  "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
+  "stars": 2157,
+  "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
+  "words": 1056,
+  "alerts": 49,
+  "score": 46.4,
+  "top": [
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 17,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 17,
+    "snippet": "s —"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'Modern Windows 11 Visual Effects'.",
+    "count": 8,
+    "snippet": "### <mark>Modern Windows 11 Visual Effects</mark>"
+   }
+  ]
+ },
+ {
+  "repo": "quartzdev666/windows-pdf-editor",
+  "url": "https://github.com/quartzdev666/windows-pdf-editor",
+  "stars": 2137,
+  "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
+  "words": 877,
+  "alerts": 48,
+  "score": 54.7,
+  "top": [
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 16,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 14,
+    "snippet": "…nd rearrange page layouts using an intuitive visual interfac<mark>e —</mark> no command line or professional editing experience required…"
+   },
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 11,
+    "snippet": "\n- **Combining invoices:**"
+   }
+  ]
+ },
+ {
+  "repo": "QuixiAI/nvdriver",
+  "url": "https://github.com/QuixiAI/nvdriver",
+  "stars": 2075,
+  "description": "",
+  "words": 1336,
+  "alerts": 66,
+  "score": 49.4,
+  "top": [
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 23,
+    "snippet": "s —"
+   },
+   {
+    "rule": "AIWordsSoft",
+    "message": "Likely AI word 'unlocked'. Use the plain word or cut it.",
+    "count": 14,
+    "snippet": "…er GPUs, Resizable BAR1 enabled by default, GPUDirect RDMA, <mark>unlocked</mark> NVENC sessions, no vGPU/hypervisor/CSP allowlists, and nati…"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'Performance vs. Proprietary NVIDIA ********** (Tesla V100-SXM2-32GB)'.",
+    "count": 13,
+    "snippet": "Performance vs. Proprietary NVIDIA ********** (Tesla V100-SXM2-32GB)"
+   }
+  ]
+ },
+ {
+  "repo": "hollow-445/windows-keyboard-manager",
+  "url": "https://github.com/hollow-445/windows-keyboard-manager",
+  "stars": 2059,
+  "description": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
+  "words": 1047,
+  "alerts": 49,
+  "score": 46.8,
+  "top": [
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 18,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 16,
+    "snippet": "\n- **Caps Lock to Escape:**"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 7,
+    "snippet": "g —"
+   }
+  ]
+ },
+ {
+  "repo": "Quill400/windows-image-viewer",
+  "url": "https://github.com/Quill400/windows-image-viewer",
+  "stars": 2036,
+  "description": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.",
+  "words": 1034,
+  "alerts": 49,
+  "score": 47.4,
+  "top": [
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 20,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 16,
+    "snippet": "g —"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for '⌨️ Default Keyboard Shortcuts'.",
+    "count": 6,
+    "snippet": "### <mark>⌨️ Default Keyboard Shortcuts</mark>"
+   }
+  ]
+ },
+ {
+  "repo": "mist-8659/windows-mouse-keyboard-sharing-kvm",
+  "url": "https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm",
+  "stars": 2007,
+  "description": "Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers.",
+  "words": 1562,
+  "alerts": 59,
+  "score": 37.8,
+  "top": [
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 26,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 15,
+    "snippet": "\n- **Server:**"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 8,
+    "snippet": "g —"
+   }
+  ]
+ },
+ {
+  "repo": "riveran0226/windows-explorer-blur-mica",
+  "url": "https://github.com/riveran0226/windows-explorer-blur-mica",
+  "stars": 1964,
+  "description": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
+  "words": 783,
+  "alerts": 33,
+  "score": 42.1,
+  "top": [
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 17,
+    "snippet": "s —"
+   },
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 15,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "Bold",
+    "message": "More than 4 bold phrases. Bold everything and nothing stands out.",
+    "count": 1,
+    "snippet": "<mark>**Windows Explorer Blur &amp; Mica is a free, open-source Windows desktop customization tool that transforms the appearance of File Explorer with modern Acrylic, Mica, transparency, and background blur effects.**</mark> Designed for Windows 10 and Windows 11 users, it brings a m…"
+   }
+  ]
+ },
+ {
+  "repo": "ZigZagBoi1/ScarlettPort",
+  "url": "https://github.com/ZigZagBoi1/ScarlettPort",
+  "stars": 1926,
+  "description": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
+  "words": 6522,
+  "alerts": 49,
+  "score": 7.5,
+  "top": [
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 40,
+    "snippet": "\n- **Frame rate:**"
+   },
+   {
+    "rule": "Arrow",
+    "message": "Arrow character. Use words: 'to', 'then', or commas between menu steps.",
+    "count": 5,
+    "snippet": "`boots` ✅ <mark>→</mark> `intro &amp; menus` ✅ → `world loads` ✅ → `full picture` ✅ → `g…"
+   },
+   {
+    "rule": "Bold",
+    "message": "More than 4 bold phrases. Bold everything and nothing stands out.",
+    "count": 1,
+    "snippet": "<mark>**Run your own Xbox Series X|S dump on a Windows PC. Its own runtime, its own launcher.**</mark>"
+   }
+  ]
+ },
+ {
+  "repo": "flint63-code/gitdesk-windows",
+  "url": "https://github.com/flint63-code/gitdesk-windows",
+  "stars": 1902,
+  "description": "Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more.",
+  "words": 1160,
+  "alerts": 61,
+  "score": 52.6,
+  "top": [
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 22,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 17,
+    "snippet": "\n- **Individual developers:**"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 12,
+    "snippet": "h —"
+   }
+  ]
+ },
+ {
+  "repo": "readmet3xt-lab/foxhound",
+  "url": "https://github.com/readmet3xt-lab/foxhound",
+  "stars": 1894,
+  "description": "Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on the Series X profile, fewer stalls. Bring your own copy of the title.",
+  "words": 7202,
+  "alerts": 23,
+  "score": 3.2,
+  "top": [
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 22,
+    "snippet": "<mark>- **First run:**</mark> every scene compiles its pipelines the first time it is sho…"
+   },
+   {
+    "rule": "Bold",
+    "message": "More than 4 bold phrases. Bold everything and nothing stands out.",
+    "count": 1,
+    "snippet": "natively on Windows from files <mark>**you**</mark> supply. foxhound is tuned for **NVIDIA RTX** GPUs: DLSS Sup…"
+   }
+  ]
+ },
+ {
+  "repo": "nocta1554/windows-video-downloader-gui",
+  "url": "https://github.com/nocta1554/windows-video-downloader-gui",
+  "stars": 1809,
+  "description": "Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, powered by yt-dlp.",
+  "words": 842,
+  "alerts": 51,
+  "score": 60.6,
+  "top": [
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 16,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 15,
+    "snippet": "…mat selection, download management, and customizable setting<mark>s —</mark> no command line required."
+   },
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 11,
+    "snippet": "\n- **Operating system:**"
+   }
+  ]
+ },
+ {
+  "repo": "Loris-593/notebook-fan-control-windows",
+  "url": "https://github.com/Loris-593/notebook-fan-control-windows",
+  "stars": 1802,
+  "description": "Free open-source Windows laptop fan control software with custom cooling profiles and notebook temperature management.",
+  "words": 813,
+  "alerts": 47,
+  "score": 57.8,
+  "top": [
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 22,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 13,
+    "snippet": "l —"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for '🧩 Compatibility and Supported Hardware'.",
+    "count": 5,
+    "snippet": "## <mark>🧩 Compatibility and Supported Hardware</mark>"
+   }
+  ]
+ },
+ {
+  "repo": "leaf7684/windows-modern-media-player",
+  "url": "https://github.com/leaf7684/windows-modern-media-player",
+  "stars": 1725,
+  "description": "Free open-source Windows media player with VLC playback, video streaming, subtitles and picture-in-picture.",
+  "words": 1209,
+  "alerts": 54,
+  "score": 44.7,
+  "top": [
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 23,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 18,
+    "snippet": "… music, streaming network media, and managing playback simpl<mark>e —</mark> without requiring a command line."
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for '🖥️ Supported Platforms'.",
+    "count": 7,
+    "snippet": "## <mark>🖥️ Supported Platforms</mark>"
+   }
+  ]
+ },
+ {
+  "repo": "Ash793318/windows-hardware-monitor",
+  "url": "https://github.com/Ash793318/windows-hardware-monitor",
+  "stars": 1704,
+  "description": "Free open-source Windows hardware monitoring app for CPU, GPU, RAM, SSD temperatures, fan speeds and system performance.",
+  "words": 1099,
+  "alerts": 55,
+  "score": 50.0,
+  "top": [
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 19,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 15,
+    "snippet": "g —"
+   },
+   {
+    "rule": "PlainWords",
+    "message": "Plain word: 'use' instead of 'utilization'.",
+    "count": 7,
+    "snippet": "…eratures, fan speeds, voltages, clock speeds, and component <mark>utilization</mark>.** Monitor CPU, GPU, motherboard, memory, and storage hardw…"
+   }
+  ]
+ },
+ {
+  "repo": "Red2076-arch/waifu2x-image-upscaler-windows",
+  "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
+  "stars": 1697,
+  "description": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
+  "words": 1369,
+  "alerts": 63,
+  "score": 46.0,
+  "top": [
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 21,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'Supported Hardware'.",
+    "count": 16,
+    "snippet": "### <mark>Supported Hardware</mark>"
+   },
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 13,
+    "snippet": "\n- **No telemetry:**"
+   }
+  ]
+ },
+ {
+  "repo": "beautifulrem/tdl-next",
+  "url": "https://github.com/beautifulrem/tdl-next",
+  "stars": 1287,
+  "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+  "words": 600,
+  "alerts": 15,
+  "score": 25.0,
+  "top": [
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 12,
+    "snippet": "h · 简"
+   },
+   {
+    "rule": "Bold",
+    "message": "More than 4 bold phrases. Bold everything and nothing stands out.",
+    "count": 1,
+    "snippet": "- <mark>**Parallel multi-DC transfers.**</mark> Dedicated media lanes per data center, with concurrency tha…"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 1,
+    "snippet": "…reaming download (8,192 chunks) | 3,056.2 ms (1.34 GiB/s) | <mark>—</mark> | 23.5 MiB |"
+   }
+  ]
+ },
+ {
+  "repo": "lsernau/grh-lean",
+  "url": "https://github.com/lsernau/grh-lean",
+  "stars": 1237,
+  "description": "A short Lean 4 proof of the Generalized Riemann Hypothesis",
+  "words": 171,
+  "alerts": 0,
+  "score": 0.0,
+  "top": []
+ },
+ {
+  "repo": "DoubleGhosty/cool_fox",
+  "url": "https://github.com/DoubleGhosty/cool_fox",
+  "stars": 1229,
+  "description": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
+  "words": 1804,
+  "alerts": 51,
+  "score": 28.3,
+  "top": [
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 30,
+    "snippet": "   - **4 GB:**"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'Quick Start (Prebuilt Release — Low-End & 4 GB VRAM Ready)'.",
+    "count": 10,
+    "snippet": "## <mark>Quick Start (Prebuilt Release — Low-End &amp; 4 GB VRAM Ready)</mark>"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 7,
+    "snippet": "## Quick Start (Prebuilt Releas<mark>e —</mark> Low-End &amp; 4 GB VRAM Ready)"
+   }
+  ]
+ },
+ {
+  "repo": "ZiZc3/VI-Patch",
+  "url": "https://github.com/ZiZc3/VI-Patch",
+  "stars": 980,
+  "description": "VI patches for PS5",
+  "words": 748,
+  "alerts": 38,
+  "score": 50.8,
+  "top": [
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 30,
+    "snippet": "\n- **Unlock FPS**:"
+   },
+   {
+    "rule": "AIWordsSoft",
+    "message": "Likely AI word 'Unlock'. Use the plain word or cut it.",
+    "count": 3,
+    "snippet": "- **<mark>Unlock</mark> FPS**: 60 FPS at 60 Hz, or 120 FPS at 120 Hz (forced on in …"
+   },
+   {
+    "rule": "Arrow",
+    "message": "Arrow character. Use words: 'to', 'then', or commas between menu steps.",
+    "count": 2,
+    "snippet": "…tings**: shows the settings game hide in the menu. **Camera <mark>→</mark> First Person** field of view and in vehicles, head bob, cam…"
+   }
+  ]
+ },
+ {
+  "repo": "gokayfem/glsl-studies",
+  "url": "https://github.com/gokayfem/glsl-studies",
+  "stars": 968,
+  "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+  "words": 10041,
+  "alerts": 8,
+  "score": 0.8,
+  "top": [
+   {
+    "rule": "CurlyQuotes",
+    "message": "Use straight quotes (''' not '’').",
+    "count": 4,
+    "snippet": "…al graphics studies for GLSL ES 3.00 and WebGL2. The project<mark>’</mark>s GLSL source, documentation, and rendered previews are avai…"
+   },
+   {
+    "rule": "Bold",
+    "message": "More than 4 bold phrases. Bold everything and nothing stands out.",
+    "count": 1,
+    "snippet": "<mark>**Standalone shaders.**</mark> Draw a full-screen triangle with a WebGL2 vertex shader and…"
+   },
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 1,
+    "snippet": "r · W"
+   }
+  ]
+ },
+ {
+  "repo": "Kite725/doom-engine-windows",
+  "url": "https://github.com/Kite725/doom-engine-windows",
+  "stars": 930,
+  "description": "Free open-source DOOM engine port for Windows with OpenGL, Vulkan rendering, advanced modding and scripting support.",
+  "words": 914,
+  "alerts": 47,
+  "score": 51.4,
+  "top": [
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 18,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 13,
+    "snippet": "y —"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'Modern Technology Meets Classic Gameplay'.",
+    "count": 7,
+    "snippet": "### <mark>Modern Technology Meets Classic Gameplay</mark>"
+   }
+  ]
+ },
+ {
+  "repo": "Willow-01409/windows-handheld-gaming-companion",
+  "url": "https://github.com/Willow-01409/windows-handheld-gaming-companion",
+  "stars": 924,
+  "description": "Free open-source Windows handheld gaming utility with gyro controls, gamepad mapping, controller profiles and performance tools.",
+  "words": 1349,
+  "alerts": 62,
+  "score": 46.0,
+  "top": [
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 21,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'Built for Portable Windows Gaming'.",
+    "count": 18,
+    "snippet": "### <mark>Built for Portable Windows Gaming</mark>"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 11,
+    "snippet": "…xperience through an intuitive touchscreen-friendly interfac<mark>e —</mark> no command line required."
+   }
+  ]
+ },
+ {
+  "repo": "elkar84/openxcom-windows-strategy-game",
+  "url": "https://github.com/elkar84/openxcom-windows-strategy-game",
+  "stars": 922,
+  "description": "Free open-source X-COM UFO Defense and Terror from the Deep remake with turn-based combat, tactical missions and mod support.",
+  "words": 1033,
+  "alerts": 42,
+  "score": 40.7,
+  "top": [
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 18,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 12,
+    "snippet": "y —"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'Two Classic Campaign Experiences'.",
+    "count": 9,
+    "snippet": "### <mark>Two Classic Campaign Experiences</mark>"
+   }
+  ]
+ },
+ {
+  "repo": "Delta-0126/unity-game-modding-framework",
+  "url": "https://github.com/Delta-0126/unity-game-modding-framework",
+  "stars": 921,
+  "description": "Free open-source Unity game mod loader and plugin framework for Mono, IL2CPP, XNA and .NET games on Windows.",
+  "words": 907,
+  "alerts": 47,
+  "score": 51.8,
+  "top": [
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 15,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 13,
+    "snippet": "g —"
+   },
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 11,
+    "snippet": "\n- **Open source:**"
+   }
+  ]
+ },
+ {
+  "repo": "ghost075364/luau-windows-runtime",
+  "url": "https://github.com/ghost075364/luau-windows-runtime",
+  "stars": 917,
+  "description": "Free standalone Luau runtime for Windows with async APIs, scripting tools, filesystem and networking support.",
+  "words": 677,
+  "alerts": 41,
+  "score": 60.6,
+  "top": [
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 17,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 12,
+    "snippet": "\n- **Luau Development:**"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 7,
+    "snippet": "e —"
+   }
+  ]
+ },
+ {
+  "repo": "rowanbyte83/windows-volume-mixer",
+  "url": "https://github.com/rowanbyte83/windows-volume-mixer",
+  "stars": 915,
+  "description": "Free Windows volume mixer to control app audio, manage playback devices, and customize sound settings.",
+  "words": 858,
+  "alerts": 47,
+  "score": 54.8,
+  "top": [
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 21,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 12,
+    "snippet": "…our listening experience through a modern graphical interfac<mark>e —</mark> no command line required.**"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'A Better Way to Control Windows Audio'.",
+    "count": 8,
+    "snippet": "### <mark>A Better Way to Control Windows Audio</mark>"
+   }
+  ]
+ },
+ {
+  "repo": "peak21/openttd-transport-tycoon-simulation",
+  "url": "https://github.com/peak21/openttd-transport-tycoon-simulation",
+  "stars": 915,
+  "description": "Free open-source transport tycoon and business simulation game for Windows with trains, road vehicles, ships and aircraft.",
+  "words": 1008,
+  "alerts": 68,
+  "score": 67.5,
+  "top": [
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 21,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 18,
+    "snippet": "g —"
+   },
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 16,
+    "snippet": "\n- **Plan ahead:**"
+   }
+  ]
+ },
+ {
+  "repo": "Forge2104/subnautica-multiplayer-mod",
+  "url": "https://github.com/Forge2104/subnautica-multiplayer-mod",
+  "stars": 915,
+  "description": "Free open-source Subnautica multiplayer mod for cooperative underwater exploration, shared bases, vehicles and survival on Windows.",
+  "words": 878,
+  "alerts": 47,
+  "score": 53.5,
+  "top": [
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 23,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 16,
+    "snippet": "\n1. **Prepare the game:**"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'Explore Subnautica Together'.",
+    "count": 7,
+    "snippet": "### <mark>Explore Subnautica Together</mark>"
+   }
+  ]
+ },
+ {
+  "repo": "Ivory153/path-of-exile-build-planner",
+  "url": "https://github.com/Ivory153/path-of-exile-build-planner",
+  "stars": 915,
+  "description": "Free offline Path of Exile build planner for skill trees, character stats, DPS calculations, items and theorycrafting on Windows.",
+  "words": 984,
+  "alerts": 44,
+  "score": 44.7,
+  "top": [
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 18,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 11,
+    "snippet": "\n- **New players:**"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 7,
+    "snippet": "r —"
+   }
+  ]
+ },
+ {
+  "repo": "Wispbyte8777/unreal-engine-lua-modding-toolkit",
+  "url": "https://github.com/Wispbyte8777/unreal-engine-lua-modding-toolkit",
+  "stars": 914,
+  "description": "Free Windows Unreal Engine 4/5 mod loader, Lua scripting framework, SDK generator and game debugging toolkit.",
+  "words": 1290,
+  "alerts": 59,
+  "score": 45.7,
+  "top": [
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 18,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'Core Development Components'.",
+    "count": 18,
+    "snippet": "### <mark>Core Development Components</mark>"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 16,
+    "snippet": "…ders and explore runtime data through an extensible framewor<mark>k —</mark> without requiring a command-line workflow for everyday modd…"
+   }
+  ]
+ },
+ {
+  "repo": "quartzdev-13/universal-rgb-controller",
+  "url": "https://github.com/quartzdev-13/universal-rgb-controller",
+  "stars": 909,
+  "description": "Free open-source RGB controller for Windows. Manage PC lighting, RGB devices, colors, effects and profiles in one app.",
+  "words": 1080,
+  "alerts": 39,
+  "score": 36.1,
+  "top": [
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 15,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 9,
+    "snippet": "\n- **Minimal setup:**"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 8,
+    "snippet": "…ps and peripherals from a unified Windows desktop applicatio<mark>n —</mark> without juggling manufacturer utilities or using the comman…"
+   }
+  ]
+ },
+ {
+  "repo": "umbra527/windows-multi-store-game-launcher",
+  "url": "https://github.com/umbra527/windows-multi-store-game-launcher",
+  "stars": 909,
+  "description": "Free open-source Windows game launcher for Epic Games, GOG and Amazon Games libraries in one desktop app.",
+  "words": 928,
+  "alerts": 43,
+  "score": 46.3,
+  "top": [
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 17,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 10,
+    "snippet": "\n- **Library:**"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'Supported Gaming Platforms'.",
+    "count": 8,
+    "snippet": "### <mark>Supported Gaming Platforms</mark>"
+   }
+  ]
+ },
+ {
+  "repo": "jadepixel6865/unreal-engine-vr-mod",
+  "url": "https://github.com/jadepixel6865/unreal-engine-vr-mod",
+  "stars": 909,
+  "description": "Universal Unreal Engine VR mod for Windows PC gaming with OpenXR, OpenVR, 6DOF tracking and stereoscopic 3D",
+  "words": 1516,
+  "alerts": 70,
+  "score": 46.2,
+  "top": [
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 31,
+    "snippet": "y —"
+   },
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 23,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'Universal PCVR Compatibility'.",
+    "count": 13,
+    "snippet": "### <mark>Universal PCVR Compatibility</mark>"
+   }
+  ]
+ },
+ {
+  "repo": "wispbyte-28/mesh-network-vpn-windows",
+  "url": "https://github.com/wispbyte-28/mesh-network-vpn-windows",
+  "stars": 908,
+  "description": "Free open-source Windows mesh VPN for secure peer-to-peer networking, virtual LANs and private SD-WAN connectivity.",
+  "words": 1013,
+  "alerts": 54,
+  "score": 53.3,
+  "top": [
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 19,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 12,
+    "snippet": "\n- **Mesh VPN:**"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 11,
+    "snippet": "g —"
+   }
+  ]
+ },
+ {
+  "repo": "loop474/league-of-legends-client-toolkit",
+  "url": "https://github.com/loop474/league-of-legends-client-toolkit",
+  "stars": 907,
+  "description": "Free open-source League of Legends client manager, LCU API toolkit, automation and desktop utilities for Windows.",
+  "words": 997,
+  "alerts": 38,
+  "score": 38.1,
+  "top": [
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 17,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 8,
+    "snippet": "…l gaming tools together in one convenient graphical interfac<mark>e —</mark> no command line required."
+   },
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 6,
+    "snippet": "\n- **No telemetry or tracking:**"
+   }
+  ]
+ },
+ {
+  "repo": "teakcode837/skyrim-together-multiplayer",
+  "url": "https://github.com/teakcode837/skyrim-together-multiplayer",
+  "stars": 907,
+  "description": "Free open-source Skyrim multiplayer mod for Windows | Play Skyrim Special Edition online with friends",
+  "words": 981,
+  "alerts": 59,
+  "score": 60.1,
+  "top": [
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 19,
+    "snippet": "r —"
+   },
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 17,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'Core Technology'.",
+    "count": 13,
+    "snippet": "### <mark>Core Technology</mark>"
+   }
+  ]
+ },
+ {
+  "repo": "pixel273594/dungeon-keeper-open-source-rts",
+  "url": "https://github.com/pixel273594/dungeon-keeper-open-source-rts",
+  "stars": 906,
+  "description": "Free open-source Dungeon Keeper remake and fan expansion with enhanced gameplay, modern graphics, multiplayer and mod support.",
+  "words": 1149,
+  "alerts": 59,
+  "score": 51.3,
+  "top": [
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 22,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 15,
+    "snippet": "\n- **Dig and expand:**"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 9,
+    "snippet": "t —"
+   }
+  ]
+ },
+ {
+  "repo": "Nova0684/ffxiv-windows-launcher",
+  "url": "https://github.com/Nova0684/ffxiv-windows-launcher",
+  "stars": 906,
+  "description": "Free open-source FFXIV launcher for Windows with faster login, auto-login, Discord integration and game enhancements.",
+  "words": 1097,
+  "alerts": 54,
+  "score": 49.2,
+  "top": [
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 23,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 12,
+    "snippet": "\n- **Convenience:**"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 11,
+    "snippet": "…gameplay enhancements through an accessible desktop interfac<mark>e—</mark>without needing to use the command line."
+   }
+  ]
+ },
+ {
+  "repo": "zephyr-85/windows-dlss-fsr-xess-manager",
+  "url": "https://github.com/zephyr-85/windows-dlss-fsr-xess-manager",
+  "stars": 906,
+  "description": "Free Windows GUI to download, manage, and swap NVIDIA DLSS, AMD FSR, and Intel XeSS game upscaling DLLs.",
+  "words": 1101,
+  "alerts": 50,
+  "score": 45.4,
+  "top": [
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 18,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 15,
+    "snippet": "…h graphics libraries through an intuitive graphical interfac<mark>e —</mark> no command line required."
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'Supported Upscaling Technologies'.",
+    "count": 9,
+    "snippet": "### <mark>Supported Upscaling Technologies</mark>"
+   }
+  ]
+ },
+ {
+  "repo": "willowlab1083/roblox-enhanced-launcher",
+  "url": "https://github.com/willowlab1083/roblox-enhanced-launcher",
+  "stars": 905,
+  "description": "Free open-source Roblox launcher for Windows with custom settings, game mods, Discord Rich Presence and more.",
+  "words": 984,
+  "alerts": 52,
+  "score": 52.8,
+  "top": [
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 18,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "AIWordsSoft",
+    "message": "Likely AI word 'Enhanced'. Use the plain word or cut it.",
+    "count": 11,
+    "snippet": "![Roblox <mark>Enhanced</mark> Launcher](assets/banner.png)"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 8,
+    "snippet": "…, and graphics configuration together in one simple interfac<mark>e —</mark> no command line required."
+   }
+  ]
+ },
+ {
+  "repo": "xeno131747/unreal-engine-archive-explorer",
+  "url": "https://github.com/xeno131747/unreal-engine-archive-explorer",
+  "stars": 902,
+  "description": "Free Windows Unreal Engine 4 & 5 archive viewer to browse PAK files, inspect game assets, preview 3D models and export textures.",
+  "words": 951,
+  "alerts": 62,
+  "score": 65.2,
+  "top": [
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 31,
+    "snippet": "… supported resources through an intuitive graphical interfac<mark>e —</mark> no command line required."
+   },
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 22,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for '🎮 Supported Game Archives'.",
+    "count": 8,
+    "snippet": "## <mark>🎮 Supported Game Archives</mark>"
+   }
+  ]
+ },
+ {
+  "repo": "raven8546/directdraw-compatibility-wrapper",
+  "url": "https://github.com/raven8546/directdraw-compatibility-wrapper",
+  "stars": 901,
+  "description": "Free DirectDraw wrapper for Windows 10/11 that fixes classic game compatibility, adds windowed mode, upscaling and OpenGL rendering.",
+  "words": 1203,
+  "alerts": 50,
+  "score": 41.6,
+  "top": [
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 20,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'Modern Display Modes for Classic Games'.",
+    "count": 14,
+    "snippet": "### <mark>Modern Display Modes for Classic Games</mark>"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 10,
+    "snippet": "y —"
+   }
+  ]
+ },
+ {
+  "repo": "Soren6346/gta4-complete-edition-fixes",
+  "url": "https://github.com/Soren6346/gta4-complete-edition-fixes",
+  "stars": 900,
+  "description": "Free GTA 4 PC fixes and enhancements for Grand Theft Auto IV and Episodes from Liberty City on Windows.",
+  "words": 819,
+  "alerts": 39,
+  "score": 47.6,
+  "top": [
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 17,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 10,
+    "snippet": "\n1. **Prepare the game:**"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 7,
+    "snippet": "s —"
+   }
+  ]
+ },
+ {
+  "repo": "elkar116/windows-gamepad-xinput-emulator",
+  "url": "https://github.com/elkar116/windows-gamepad-xinput-emulator",
+  "stars": 900,
+  "description": "Free Windows gamepad emulator to map controllers, steering wheels and joysticks to Xbox 360 XInput.",
+  "words": 995,
+  "alerts": 42,
+  "score": 42.2,
+  "top": [
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 18,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 14,
+    "snippet": "… wheels and other input devices through a graphical interfac<mark>e —</mark> no command line required."
+   },
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 5,
+    "snippet": "\n- **No unnecessary telemetry:**"
+   }
+  ]
+ },
+ {
+  "repo": "Ivory-73/cyberpunk-2077-modding-framework",
+  "url": "https://github.com/Ivory-73/cyberpunk-2077-modding-framework",
+  "stars": 899,
+  "description": "Free Cyberpunk 2077 modding framework for Windows with Lua scripting, developer console, mod tools and game customization.",
+  "words": 773,
+  "alerts": 39,
+  "score": 50.5,
+  "top": [
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 17,
+    "snippet": "<mark>## ✨</mark> Features"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 13,
+    "snippet": "g —"
+   },
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 5,
+    "snippet": "\n- **Open source:**"
+   }
+  ]
+ }
+]
