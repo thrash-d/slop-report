@@ -15,7 +15,11 @@ permissions:
 
 jobs:
   tag:
-    runs-on: ubuntu-latest
+    runs-on: ${{ github.event.repository.visibility == 'public' && 'ubuntu-latest' || fromJSON('["self-hosted", "windows"]') }}
+    defaults:
+      run:
+        # The hosted default (bash -e), without the pipefail that "shell: bash" adds.
+        shell: bash --noprofile --norc -e {0}
     steps:
       - uses: actions/checkout@v7
       - run: |

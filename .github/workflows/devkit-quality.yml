@@ -6,11 +6,11 @@
 # set to true (Settings > Secrets and variables > Actions > Variables).
 name: devkit-quality
 
+# Monthly and by hand only. The local identity and gitleaks hooks check
+# every commit before it is pushed.
 on:
-  push:
-  pull_request:
   schedule:
-    - cron: "23 13 * * 1"
+    - cron: "23 13 1 * *"
   workflow_dispatch:
 
 permissions:
@@ -22,10 +22,17 @@ env:
   GITLEAKS_VERSION: "8.30.1"
   RUFF_VERSION: "0.16.9"
   JSCPD_VERSION: "5.3.2"
+  GDSTYLE_VERSION: "0.8.0"
+  GDSTYLE_SHA256: "2d6611eef86fbdb8bac80685bedb9d936d8ceb4ad701995e34f50a558846f64f"
+  GDSTYLE_SHA256_WINDOWS: "9ee5e6e80f2589b4bcd6250286a46614c8a0d7b7aa9800dd9e5a4a79f98aeb31"
 
 jobs:
   quality:
-    runs-on: ubuntu-latest
+    runs-on: ${{ github.event.repository.visibility == 'public' && 'ubuntu-latest' || fromJSON('["self-hosted", "windows"]') }}
+    defaults:
+      run:
+        # The hosted default (bash -e), without the pipefail that "shell: bash" adds.
+        shell: bash --noprofile --norc -e {0}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -38,6 +45,21 @@ jobs:
       - name: Install tools
         run: |
           set -euo pipefail
+          if [ "$RUNNER_OS" = Windows ]; then
+            # Self-hosted Windows runner: Windows builds, kept in the runner's tool cache per version set.
+            bin="$(cygpath -u "$RUNNER_TOOL_CACHE")/devkit-${OSV_VERSION}-${GITLEAKS_VERSION}-${VALE_VERSION}-${RUFF_VERSION}"
+            if [ ! -f "$bin/done" ]; then
+              rm -rf "$bin"; mkdir -p "$bin/zip"
+              curl -sSfL "https://github.com/google/osv-scanner/releases/download/v${OSV_VERSION}/osv-scanner_windows_amd64.exe" -o "$bin/osv-scanner.exe"
+              curl -sSfL "https://github.com/gitleaks/gitleaks/releases/download/v${GITLEAKS_VERSION}/gitleaks_${GITLEAKS_VERSION}_windows_x64.zip" -o "$bin/zip/gitleaks.zip"
+              curl -sSfL "https://github.com/vale-cli/vale/releases/download/v${VALE_VERSION}/vale_${VALE_VERSION}_Windows_64-bit.zip" -o "$bin/zip/vale.zip"
+              curl -sSfL "https://github.com/astral-sh/ruff/releases/download/${RUFF_VERSION}/ruff-x86_64-pc-windows-msvc.zip" -o "$bin/zip/ruff.zip"
+              for z in "$bin"/zip/*.zip; do unzip -q -j -o "$z" '*.exe' -d "$bin"; done
+              rm -rf "$bin/zip"; touch "$bin/done"
+            fi
+            cygpath -w "$bin" >> "$GITHUB_PATH"
+            exit 0
+          fi
           mkdir -p "$HOME/bin"
           echo "$HOME/bin" >> "$GITHUB_PATH"
           curl -sSfL "https://github.com/google/osv-scanner/releases/download/v${OSV_VERSION}/osv-scanner_linux_amd64" -o "$HOME/bin/osv-scanner"
@@ -79,6 +101,27 @@ jobs:
           else
             ruff check --config .devkit/kit/ruff.toml --output-format github .
           fi
+
+      - name: GDScript lint (gdstyle)
+        id: gdstyle
+        continue-on-error: ${{ vars.DEVKIT_BLOCKING != 'true' }}
+        run: |
+          set -euo pipefail
+          mapfile -d '' -t files < <(git ls-files -z -- '*.gd' ':(exclude,glob).devkit/**' ':(exclude,glob)**/addons/**' ':(exclude,glob)**/.godot/**')
+          if [ "${#files[@]}" -eq 0 ]; then echo "No GDScript files."; exit 0; fi
+          tmp="$RUNNER_TEMP"; asset=gdstyle-x86_64-unknown-linux-gnu.tar.gz; sum="$GDSTYLE_SHA256"
+          if [ "$RUNNER_OS" = Windows ]; then
+            tmp=$(cygpath -u "$RUNNER_TEMP"); asset=gdstyle-x86_64-pc-windows-msvc.zip; sum="$GDSTYLE_SHA256_WINDOWS"
+          fi
+          pkg="$tmp/$asset"
+          curl -sSfL "https://github.com/atelico/gdstyle/releases/download/v${GDSTYLE_VERSION}/$asset" -o "$pkg"
+          echo "$sum  $pkg" | sha256sum -c -
+          mkdir -p "$tmp/gdstyle"
+          case "$asset" in *.zip) unzip -q -o "$pkg" -d "$tmp/gdstyle" ;; *) tar -xzf "$pkg" -C "$tmp/gdstyle" ;; esac
+          exe=$(find "$tmp/gdstyle" -type f \( -name gdstyle -o -name gdstyle.exe \) | head -n 1)
+          cfg=.devkit/kit/gdstyle.toml
+          for own in .gdstyle.toml gdstyle.toml; do if [ -f "$own" ]; then cfg="$own"; fi; done
+          "$exe" check --no-color --max-warnings 0 --config "$cfg" "${files[@]}"
 
       - name: JavaScript lint (npm run lint)
         id: eslint
@@ -123,6 +166,13 @@ jobs:
           if [ ! -f .devkit/duplicates.json ]; then echo "No .devkit/duplicates.json."; exit 0; fi
           python3 .devkit/kit/check_duplicates.py --root .
 
+      - name: Slop fonts (check_fonts)
+        id: fonts
+        continue-on-error: ${{ vars.DEVKIT_BLOCKING != 'true' }}
+        run: |
+          if [ ! -f .devkit/kit/check_fonts.py ]; then echo "Kit has no font check; run devkit.ps1 update."; exit 0; fi
+          python3 .devkit/kit/check_fonts.py --root .
+
       - name: Writing style on changed files (Vale)
         id: vale
         continue-on-error: ${{ vars.DEVKIT_BLOCKING != 'true' }}
@@ -141,12 +191,27 @@ jobs:
             '*.md' '*.txt' '*.html' '*.py' '*.js' '*.jsx' '*.ts' '*.tsx' '*.ps1' '*.psm1' \
             ':(exclude,glob).devkit/**' ':(exclude,glob)**/node_modules/**' > "$list"
           mapfile -d '' -t files < "$list"
-          if [ "${#files[@]}" -eq 0 ]; then echo "No changed text or code files."; exit 0; fi
+          # Vale has no GDScript grammar, so .gd goes through stdin as Python.
+          gdlist="$RUNNER_TEMP/vale-gd-files"
+          git -c core.quotePath=false diff -z --name-only --diff-filter=ACMR "$base" HEAD -- \
+            '*.gd' ':(exclude,glob).devkit/**' ':(exclude,glob)**/addons/**' > "$gdlist"
+          mapfile -d '' -t gdfiles < "$gdlist"
+          if [ "${#files[@]}" -eq 0 ] && [ "${#gdfiles[@]}" -eq 0 ]; then echo "No changed text or code files."; exit 0; fi
           # Vale exits 1 only for error-level alerts. Treat any warning as a finding.
           out="$RUNNER_TEMP/vale-out"
           set +e
-          vale --config .devkit/kit/vale.ini --minAlertLevel=warning --output=line "${files[@]}" > "$out"
-          code=$?
+          code=0
+          : > "$out"
+          if [ "${#files[@]}" -gt 0 ]; then
+            vale --config .devkit/kit/vale.ini --minAlertLevel=warning --output=line "${files[@]}" > "$out"
+            code=$?
+          fi
+          for f in "${gdfiles[@]}"; do
+            hits=$(vale --config .devkit/kit/vale.ini --minAlertLevel=warning --output=line --ext=.py < "$f")
+            c=$?
+            if [ "$c" -gt "$code" ]; then code=$c; fi
+            if [ -n "$hits" ]; then printf '%s\n' "$hits" | awk -v f="$f: " '{ print f $0 }' >> "$out"; fi
+          done
           set -e
           cat "$out"
           if [ "$code" -gt 1 ]; then exit "$code"; fi
@@ -179,9 +244,11 @@ jobs:
             echo "| Vulnerable dependencies | ${{ steps.osv.outcome }} |"
             echo "| Leaked secrets | ${{ steps.gitleaks.outcome }} |"
             echo "| Python bugs | ${{ steps.ruff.outcome }} |"
+            echo "| GDScript lint | ${{ steps.gdstyle.outcome }} |"
             echo "| JavaScript lint | ${{ steps.eslint.outcome }} |"
             echo "| Copied code, new this push | ${{ steps.jscpd.outputs.skipped == 'true' && 'skipped' || steps.jscpd.outcome }} |"
             echo "| Repeated definitions | ${{ steps.dupes.outcome }} |"
+            echo "| Slop fonts | ${{ steps.fonts.outcome }} |"
             echo "| Writing style, changed files | ${{ steps.vale.outputs.skipped == 'true' && 'skipped' || steps.vale.outcome }} |"
             echo "| Commit messages, report only | ${{ steps.commits.outputs.skipped == 'true' && 'skipped' || steps.commits.outcome }} |"
             echo ""
@@ -193,9 +260,11 @@ jobs:
           warn "Vulnerable dependencies" "${{ steps.osv.outcome }}"
           warn "Leaked secrets" "${{ steps.gitleaks.outcome }}"
           warn "Python bugs" "${{ steps.ruff.outcome }}"
+          warn "GDScript lint" "${{ steps.gdstyle.outcome }}"
           warn "JavaScript lint" "${{ steps.eslint.outcome }}"
           warn "Copied code, new this push" "${{ steps.jscpd.outcome }}"
           warn "Repeated definitions" "${{ steps.dupes.outcome }}"
+          warn "Slop fonts" "${{ steps.fonts.outcome }}"
           warn "Writing style, changed files" "${{ steps.vale.outcome }}"
           # A leaked secret fails the run even when DEVKIT_BLOCKING is off. After
           # rotating one, add its fingerprint from the log to .gitleaksignore.

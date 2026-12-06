@@ -19,7 +19,11 @@ permissions:
 jobs:
   check:
     if: github.event.pull_request.user.login == 'dependabot[bot]'
-    runs-on: ubuntu-latest
+    runs-on: ${{ github.event.repository.visibility == 'public' && 'ubuntu-latest' || fromJSON('["self-hosted", "windows"]') }}
+    defaults:
+      run:
+        # The hosted default (bash -e), without the pipefail that "shell: bash" adds.
+        shell: bash --noprofile --norc -e {0}
     steps:
       - uses: actions/checkout@v7
 
@@ -28,8 +32,17 @@ jobs:
           node-version: "lts/*"
 
       - uses: actions/setup-python@v7
+        if: runner.os != 'Windows'
         with:
           python-version: "3.12"
+
+      # setup-python can't install without admin rights on a self-hosted
+      # Windows runner, so use the machine's Python in a throwaway venv.
+      - name: Python venv (Windows runner)
+        if: runner.os == 'Windows'
+        run: |
+          python -m venv "$RUNNER_TEMP/venv"
+          echo "$RUNNER_TEMP\\venv\\Scripts" >> "$GITHUB_PATH"
 
       - name: Build and test
         run: |
@@ -56,7 +69,11 @@ jobs:
 
   merge:
     needs: check
-    runs-on: ubuntu-latest
+    runs-on: ${{ github.event.repository.visibility == 'public' && 'ubuntu-latest' || fromJSON('["self-hosted", "windows"]') }}
+    defaults:
+      run:
+        # The hosted default (bash -e), without the pipefail that "shell: bash" adds.
+        shell: bash --noprofile --norc -e {0}
     permissions:
       contents: write
       pull-requests: write

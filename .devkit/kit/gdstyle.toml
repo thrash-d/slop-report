@@ -1,0 +1,27 @@
+# Used by devkit-quality and the GDScript hook only when the repo has no gdstyle
+# config of its own. Follows the official Godot GDScript style guide.
+
+# The style guide's limit. ruff.toml sets no line length.
+max_line_length = 100
+# fmt leaves comment wrapping to the writer.
+comment_wrap = "off"
+exclude = [".devkit", ".godot", "addons", "node_modules", "build", "dist"]
+
+[rules]
+# Runs every frame, so a lookup there is a real cost.
+"quality/process-get-node" = "error"
+
+# Size limits aren't in the style guide, and they flag working code.
+"quality/max-function-length" = "off"
+"quality/max-file-length" = "off"
+"quality/max-parameters" = "off"
+"quality/max-class-variables" = "off"
+"quality/max-public-methods" = "off"
+"quality/max-inner-classes" = "off"
+"quality/max-returns" = "off"
+"quality/max-branches" = "off"
+"quality/max-local-variables" = "off"
+
+# Spawning nodes in a loop and waiting in a loop are normal in games.
+"quality/allocation-in-loop" = "off"
+"quality/await-in-loop" = "off"
