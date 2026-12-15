@@ -1,0 +1,1366 @@
+[
+ {
+  "repo": "tiann/iDroid",
+  "url": "https://github.com/tiann/iDroid",
+  "stars": 13540,
+  "description": "Open an app. You're in iOS.",
+  "words": 1406,
+  "alerts": 17,
+  "score": 12.1,
+  "top": [
+   {
+    "rule": "Arrow",
+    "message": "Arrow character. Use words: 'to', 'then', or commas between menu steps.",
+    "count": 6,
+    "snippet": "… or refresh Android folder*, then enable *iDroid* in *Files <mark>→</mark> Browse → … → Edit*."
+   },
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 4,
+    "snippet": "e · D"
+   },
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 4,
+    "snippet": "   - **Check device:**"
+   }
+  ]
+ },
+ {
+  "repo": "51bodila/all-uncensored-ai",
+  "url": "https://github.com/51bodila/all-uncensored-ai",
+  "stars": 6835,
+  "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+  "words": 2356,
+  "alerts": 8,
+  "score": 3.4,
+  "top": [
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 5,
+    "snippet": "\n- **UGI**:"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'Connect GrokBot'.",
+    "count": 2,
+    "snippet": "## <mark>Connect GrokBot</mark>"
+   },
+   {
+    "rule": "Bold",
+    "message": "More than 4 bold phrases. Bold everything and nothing stands out.",
+    "count": 1,
+    "snippet": "<mark>**macOS and Linux**</mark>"
+   }
+  ]
+ },
+ {
+  "repo": "RitOnchain/awesome-claude-trading",
+  "url": "https://github.com/RitOnchain/awesome-claude-trading",
+  "stars": 4610,
+  "description": "Curated list of awesome Claude trading resources.",
+  "words": 977,
+  "alerts": 82,
+  "score": 83.9,
+  "top": [
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 46,
+    "snippet": "h · 简"
+   },
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 21,
+    "snippet": "<mark>## ⚡</mark> What is this?"
+   },
+   {
+    "rule": "Arrow",
+    "message": "Arrow character. Use words: 'to', 'then', or commas between menu steps.",
+    "count": 11,
+    "snippet": "…* from published research, rewritten in plain English: idea <mark>→</mark> why → rules → how it fails → original paper"
+   }
+  ]
+ },
+ {
+  "repo": "51bodila/quant-trading-math",
+  "url": "https://github.com/51bodila/quant-trading-math",
+  "stars": 3939,
+  "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+  "words": 923,
+  "alerts": 87,
+  "score": 94.3,
+  "top": [
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 54,
+    "snippet": "| **[<mark>1 · P</mark>robability](levels/01-probability/README.md)** | *the langua…"
+   },
+   {
+    "rule": "Arrow",
+    "message": "Arrow character. Use words: 'to', 'then', or commas between menu steps.",
+    "count": 17,
+    "snippet": "…n English. Same strategy, same Sharpe 1.18: one idea tested <mark>→</mark> *promising but unproven*; best of 50 → *no evidence of edge…"
+   },
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 15,
+    "snippet": "<mark>## ⚡</mark> What is this?"
+   }
+  ]
+ },
+ {
+  "repo": "anshpay/simbox",
+  "url": "https://github.com/anshpay/simbox",
+  "stars": 3394,
+  "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+  "words": 2233,
+  "alerts": 65,
+  "score": 29.1,
+  "top": [
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 22,
+    "snippet": "c · B"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 12,
+    "snippet": "…top (AMD Ryzen 7 5800H · Radeon Vega `RADV` · `/dev/udmabuf`<mark>) —</mark> Apple 27.2 zero-VM simulators powered by [`x86Sim`](https:/…"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'Live Demos'.",
+    "count": 10,
+    "snippet": "## <mark>Live Demos</mark>"
+   }
+  ]
+ },
+ {
+  "repo": "QwenLM/Qwen-SVG",
+  "url": "https://github.com/QwenLM/Qwen-SVG",
+  "stars": 3303,
+  "description": "",
+  "words": 1163,
+  "alerts": 24,
+  "score": 20.6,
+  "top": [
+   {
+    "rule": "CurlyQuotes",
+    "message": "Use straight quotes (''' not '’').",
+    "count": 12,
+    "snippet": "…s on the left. On the right, three panels show the character<mark>’</mark>s movements, the Chinese subtitles, and the reconstructed sp…"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'Vision | Drawing with code'.",
+    "count": 4,
+    "snippet": "## <mark>Vision | Drawing with code</mark>"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 3,
+    "snippet": "🎨 —"
+   }
+  ]
+ },
+ {
+  "repo": "RitOnchain/awesome-free-ai-apis",
+  "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+  "stars": 2902,
+  "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+  "words": 3418,
+  "alerts": 122,
+  "score": 35.7,
+  "top": [
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 55,
+    "snippet": "s · 🧠"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 40,
+    "snippet": "… free); 400 RPM with a key (pay-as-you-go) | ✉️ Email | ✅ | <mark>—</mark> | 26 |"
+   },
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 21,
+    "snippet": "<mark>## ⚡</mark> What is this?"
+   }
+  ]
+ },
+ {
+  "repo": "ACE-Music/ACE-Music-V1-Flash",
+  "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+  "stars": 2557,
+  "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+  "words": 1423,
+  "alerts": 18,
+  "score": 12.6,
+  "top": [
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 8,
+    "snippet": "* · ["
+   },
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 6,
+    "snippet": "\n- 🎤"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'Loop Is All You Need for SOTA Music Generation'.",
+    "count": 3,
+    "snippet": "&lt;h3 align=&quot;center&quot;&gt;<mark>Loop Is All You Need for SOTA Music Generation</mark>&lt;/h3&gt;"
+   }
+  ]
+ },
+ {
+  "repo": "anomalyco/blood",
+  "url": "https://github.com/anomalyco/blood",
+  "stars": 1959,
+  "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+  "words": 225,
+  "alerts": 9,
+  "score": 40.0,
+  "top": [
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 4,
+    "snippet": "\n- **Zero `unsafe`:**"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'Why Blood?'.",
+    "count": 2,
+    "snippet": "## <mark>Why Blood?</mark>"
+   },
+   {
+    "rule": "Bold",
+    "message": "More than 4 bold phrases. Bold everything and nothing stands out.",
+    "count": 1,
+    "snippet": "A safe systems programming language with <mark>**zero `unsafe`**</mark>, typed effects, ownership &amp; value semantics, and a self-hos…"
+   }
+  ]
+ },
+ {
+  "repo": "anomalyco/tear",
+  "url": "https://github.com/anomalyco/tear",
+  "stars": 1860,
+  "description": "Deterministic simulation and model-based testing. Verify your code.",
+  "words": 924,
+  "alerts": 3,
+  "score": 3.2,
+  "top": [
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 2,
+    "snippet": "…inding concurrency, state, and protocol bugs in real softwar<mark>e—</mark>combining deterministic tests that drive real apps (one proc…"
+   },
+   {
+    "rule": "Bold",
+    "message": "More than 4 bold phrases. Bold everything and nothing stands out.",
+    "count": 1,
+    "snippet": "<mark>**tear**</mark> is a toolkit for finding concurrency, state, and protocol b…"
+   }
+  ]
+ },
+ {
+  "repo": "petergpt/cpp-3d-styles",
+  "url": "https://github.com/petergpt/cpp-3d-styles",
+  "stars": 1846,
+  "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+  "words": 569,
+  "alerts": 8,
+  "score": 14.1,
+  "top": [
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 5,
+    "snippet": "* · E"
+   },
+   {
+    "rule": "CurlyQuotes",
+    "message": "Use straight quotes (''' not '’').",
+    "count": 2,
+    "snippet": "…reets at night**. The agent studies the code behind the tram<mark>’</mark>s reflection in the demo above and adapts it to the ferry li…"
+   },
+   {
+    "rule": "Bold",
+    "message": "More than 4 bold phrases. Bold everything and nothing stands out.",
+    "count": 1,
+    "snippet": "<mark>**[Browse all 630 styles on ChatGPT Sites](https://cpp-3d-styles.petergostev.chatgpt.site/)**</mark> · [Explore 15 longer films](films/README.md) · [Watch the 2…"
+   }
+  ]
+ },
+ {
+  "repo": "erkamyaman/sleepytoken",
+  "url": "https://github.com/erkamyaman/sleepytoken",
+  "stars": 1667,
+  "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+  "words": 1672,
+  "alerts": 7,
+  "score": 4.2,
+  "top": [
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 5,
+    "snippet": "l · R"
+   },
+   {
+    "rule": "ThreeAdjectives",
+    "message": "Three-adjective stack. Pick the one that's true.",
+    "count": 1,
+    "snippet": "An agent reads the ranked ideas and picks tonight&#x27;s work: <mark>unfinished, worth doing, and doable</mark> alone in a few hours."
+   },
+   {
+    "rule": "Bold",
+    "message": "More than 4 bold phrases. Bold everything and nothing stands out.",
+    "count": 1,
+    "snippet": "<mark>**Your subscriptions reset whether you used them or not.**</mark> Claude Pro and Max, ChatGPT Plus and Pro"
+   }
+  ]
+ },
+ {
+  "repo": "facebookresearch/universal-brain",
+  "url": "https://github.com/facebookresearch/universal-brain",
+  "stars": 1655,
+  "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+  "words": 737,
+  "alerts": 13,
+  "score": 17.6,
+  "top": [
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 7,
+    "snippet": "o · P"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'One foundation model for EEG, MEG, iEEG, fMRI and fNIRS'.",
+    "count": 2,
+    "snippet": "### <mark>One foundation model for EEG, MEG, iEEG, fMRI and fNIRS</mark>"
+   },
+   {
+    "rule": "AIWordsSoft",
+    "message": "Likely AI word 'robust'. Use the plain word or cut it.",
+    "count": 2,
+    "snippet": "| EEG | 200 Hz | band-pass 0.1–75 Hz, notch 50 and 60 Hz | <mark>robust</mark> scaling per channel, clipped at ±20 | 8 s | 0.5 s of a chan…"
+   }
+  ]
+ },
+ {
+  "repo": "walidboulanouar/freefall",
+  "url": "https://github.com/walidboulanouar/freefall",
+  "stars": 1494,
+  "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+  "words": 3169,
+  "alerts": 3,
+  "score": 0.9,
+  "top": [
+   {
+    "rule": "HeadingAside",
+    "message": "Parenthetical aside in a heading. A heading is a label; move the aside into the body or cut it.",
+    "count": 2,
+    "snippet": "## Live mode <mark>(preview)</mark>"
+   },
+   {
+    "rule": "Bold",
+    "message": "More than 4 bold phrases. Bold everything and nothing stands out.",
+    "count": 1,
+    "snippet": "…es your computer](#what-leaves-your-computer)), then runs a <mark>**dry run**</mark>: Freefall plans steps on your real screen and shows where i…"
+   }
+  ]
+ },
+ {
+  "repo": "warpdotdev/open-factory-spec",
+  "url": "https://github.com/warpdotdev/open-factory-spec",
+  "stars": 1373,
+  "description": "Open Factory Spec is an open, declarative specification for building software factories.",
+  "words": 1526,
+  "alerts": 36,
+  "score": 23.6,
+  "top": [
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 30,
+    "snippet": "\n- **Blueprints:**"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'What is the Open Factory Spec?'.",
+    "count": 4,
+    "snippet": "## <mark>What is the Open Factory Spec?</mark>"
+   },
+   {
+    "rule": "Bold",
+    "message": "More than 4 bold phrases. Bold everything and nothing stands out.",
+    "count": 1,
+    "snippet": "The <mark>**Open Factory Spec**</mark> is a declarative, version-controlled specification for desc…"
+   }
+  ]
+ },
+ {
+  "repo": "mikutyan4/P-Accept",
+  "url": "https://github.com/mikutyan4/P-Accept",
+  "stars": 1142,
+  "description": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
+  "words": 1249,
+  "alerts": 45,
+  "score": 36.0,
+  "top": [
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 16,
+    "snippet": "### Know where your AI paper really stand<mark>s —</mark> *before* you wait 6 months for reviews."
+   },
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 10,
+    "snippet": "h · 简"
+   },
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 7,
+    "snippet": "\n- **Built-In Preset Conference Catalog (Preset-First Same-Field Fetching):**"
+   }
+  ]
+ },
+ {
+  "repo": "51bodila/awesome-chatgpt-trading",
+  "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+  "stars": 1096,
+  "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+  "words": 1558,
+  "alerts": 80,
+  "score": 51.3,
+  "top": [
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 43,
+    "snippet": "p · 📈"
+   },
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 22,
+    "snippet": "<mark>## ⚡</mark> What is this?"
+   },
+   {
+    "rule": "Arrow",
+    "message": "Arrow character. Use words: 'to', 'then', or commas between menu steps.",
+    "count": 11,
+    "snippet": "…* from published research, rewritten in plain English: idea <mark>→</mark> why → rules → how it fails → original paper"
+   }
+  ]
+ },
+ {
+  "repo": "huami1314/Facet",
+  "url": "https://github.com/huami1314/Facet",
+  "stars": 959,
+  "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+  "words": 313,
+  "alerts": 10,
+  "score": 31.9,
+  "top": [
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 6,
+    "snippet": "…Tweaks | Show seconds in system time (`HH:mm:ss`, Date &amp; Tim<mark>e —</mark> does not affect status bar), status bar build version, free…"
+   },
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 2,
+    "snippet": "<mark>- **Status Bar**:</mark> automatically uses the classic `statusBarOverrides` struct …"
+   },
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 1,
+    "snippet": "h · 简"
+   }
+  ]
+ },
+ {
+  "repo": "Jaksenc/icon-design",
+  "url": "https://github.com/Jaksenc/icon-design",
+  "stars": 853,
+  "description": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
+  "words": 603,
+  "alerts": 10,
+  "score": 16.6,
+  "top": [
+   {
+    "rule": "Arrow",
+    "message": "Arrow character. Use words: 'to', 'then', or commas between menu steps.",
+    "count": 3,
+    "snippet": "Open **Settings <mark>→</mark> Plugins**, paste `https://github.com/Jaksenc/icon-design`, …"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'Quick install (Claude Code, Codex, Cursor, and more)'.",
+    "count": 2,
+    "snippet": "### <mark>Quick install (Claude Code, Codex, Cursor, and more)</mark>"
+   },
+   {
+    "rule": "HeadingAside",
+    "message": "Parenthetical aside in a heading. A heading is a label; move the aside into the body or cut it.",
+    "count": 2,
+    "snippet": "### Quick install <mark>(Claude Code, Codex, Cursor, and more)</mark>"
+   }
+  ]
+ },
+ {
+  "repo": "bunnymarcus/nano-banana-3-api",
+  "url": "https://github.com/bunnymarcus/nano-banana-3-api",
+  "stars": 802,
+  "description": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
+  "words": 2207,
+  "alerts": 123,
+  "score": 55.7,
+  "top": [
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 51,
+    "snippet": "s · c"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 46,
+    "snippet": "# Nano Banana 3 AP<mark>I —</mark> Python, Node.js and cURL examples (Gemini Nano Banana 3)"
+   },
+   {
+    "rule": "Arrow",
+    "message": "Arrow character. Use words: 'to', 'then', or commas between menu steps.",
+    "count": 10,
+    "snippet": "| `POST` | `/generate` | create a task <mark>→</mark> `201 {task_uuid, status, price}` |"
+   }
+  ]
+ },
+ {
+  "repo": "seek0999v2/Polaris",
+  "url": "https://github.com/seek0999v2/Polaris",
+  "stars": 783,
+  "description": "Free Fortnite companion app for Windows: today's item shop, a map of every chest and NPC, sprites, Infinite odds and patch changes read from the game files. No sign-in needed.",
+  "words": 1565,
+  "alerts": 12,
+  "score": 7.7,
+  "top": [
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 5,
+    "snippet": "\n- **Quests**:"
+   },
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 3,
+    "snippet": "e · I"
+   },
+   {
+    "rule": "Bold",
+    "message": "More than 4 bold phrases. Bold everything and nothing stands out.",
+    "count": 1,
+    "snippet": "<mark>**No sign-in needed.**</mark> The map, shop, cosmetics, sprites, Infinite and patch chang…"
+   }
+  ]
+ },
+ {
+  "repo": "weightspacelabs/theta",
+  "url": "https://github.com/weightspacelabs/theta",
+  "stars": 769,
+  "description": "Theta - a foundation model of neural networks",
+  "words": 794,
+  "alerts": 38,
+  "score": 47.9,
+  "top": [
+   {
+    "rule": "Arrow",
+    "message": "Arrow character. Use words: 'to', 'then', or commas between menu steps.",
+    "count": 25,
+    "snippet": "Top-1 accuracy from the encoder latents <mark>→</mark> after 10 refinement steps (&quot;unseen&quot;: from our model zoos, n…"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 8,
+    "snippet": "…ode model weights into a compact, differentiable latent spac<mark>e—</mark>and decode them back into functional networks."
+   },
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 2,
+    "snippet": "g · M"
+   }
+  ]
+ },
+ {
+  "repo": "cayden970207/nb3-pixel-character-craft",
+  "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+  "stars": 748,
+  "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+  "words": 1230,
+  "alerts": 66,
+  "score": 53.7,
+  "top": [
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 15,
+    "snippet": "<mark># 🎨</mark> Nano Banana 3 Pixel Character Craft **V2** (`nb3-pixel-char…"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for '🆕 What's New in V2 (******)?'.",
+    "count": 15,
+    "snippet": "🆕 What&#x27;s New in V2 (******)?"
+   },
+   {
+    "rule": "HeadingAside",
+    "message": "Parenthetical aside in a heading. A heading is a label; move the aside into the body or cut it.",
+    "count": 11,
+    "snippet": "(*************************)"
+   }
+  ]
+ },
+ {
+  "repo": "lostfnm/hotd0g",
+  "url": "https://github.com/lostfnm/hotd0g",
+  "stars": 729,
+  "description": "",
+  "words": 756,
+  "alerts": 2,
+  "score": 2.6,
+  "top": [
+   {
+    "rule": "PlainWords",
+    "message": "Plain word: 'use' instead of 'utilize'.",
+    "count": 1,
+    "snippet": "Interestingly enough this method does not <mark>utilize</mark> the check that is used for all the other ones, the VCAccess…"
+   },
+   {
+    "rule": "Chatbot",
+    "message": "Chatbot artifact: 'Feel free to'.",
+    "count": 1,
+    "snippet": "… not figure out if the impact here can be further improved. <mark>Feel free to</mark> let me know on Discord @lostfnm or submit a PR :)"
+   }
+  ]
+ },
+ {
+  "repo": "lovisdotio/cloud-lab",
+  "url": "https://github.com/lovisdotio/cloud-lab",
+  "stars": 705,
+  "description": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
+  "words": 499,
+  "alerts": 2,
+  "score": 4.0,
+  "top": [
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 2,
+    "snippet": "b · F"
+   }
+  ]
+ },
+ {
+  "repo": "anomalyco/baku",
+  "url": "https://github.com/anomalyco/baku",
+  "stars": 678,
+  "description": "Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)",
+  "words": 1133,
+  "alerts": 0,
+  "score": 0.0,
+  "top": []
+ },
+ {
+  "repo": "SamG-Coder/ProcThreeTree",
+  "url": "https://github.com/SamG-Coder/ProcThreeTree",
+  "stars": 675,
+  "description": "",
+  "words": 4650,
+  "alerts": 139,
+  "score": 29.9,
+  "top": [
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 70,
+    "snippet": "s · E"
+   },
+   {
+    "rule": "Arrow",
+    "message": "Arrow character. Use words: 'to', 'then', or commas between menu steps.",
+    "count": 52,
+    "snippet": "Open **Workspace <mark>→</mark> Shader graph** on an English Oak at seed 42. Choose **Anime…"
+   },
+   {
+    "rule": "CurlyQuotes",
+    "message": "Use straight quotes ('\"' not '“').",
+    "count": 8,
+    "snippet": "Open **Asset library → Describe a tree**. Try <mark>“</mark>A 12 m English Oak with Silver Birch bark and Japanese Maple…"
+   }
+  ]
+ },
+ {
+  "repo": "Exploit-Garbage/Plumb",
+  "url": "https://github.com/Exploit-Garbage/Plumb",
+  "stars": 638,
+  "description": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
+  "words": 1231,
+  "alerts": 29,
+  "score": 23.6,
+  "top": [
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 13,
+    "snippet": "\n- **Real deployment before analysis**:"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'Disclosed Vulnerability Results'.",
+    "count": 11,
+    "snippet": "## <mark>Disclosed Vulnerability Results</mark>"
+   },
+   {
+    "rule": "HeadingAside",
+    "message": "Parenthetical aside in a heading. A heading is a label; move the aside into the body or cut it.",
+    "count": 2,
+    "snippet": "## Quick Start <mark>(Adaptive + Real Deployment First)</mark>"
+   }
+  ]
+ },
+ {
+  "repo": "xsser/agx",
+  "url": "https://github.com/xsser/agx",
+  "stars": 581,
+  "description": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
+  "words": 485,
+  "alerts": 19,
+  "score": 39.2,
+  "top": [
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 10,
+    "snippet": ") —"
+   },
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 8,
+    "snippet": "x · 2"
+   },
+   {
+    "rule": "Bold",
+    "message": "More than 4 bold phrases. Bold everything and nothing stands out.",
+    "count": 1,
+    "snippet": "&gt; <mark>**1-Click AI Setup**</mark> — Copy and paste this prompt into **Antigravity, Claude Cod…"
+   }
+  ]
+ },
+ {
+  "repo": "lmdk321321/AI-API-Gateway-Rankings",
+  "url": "https://github.com/lmdk321321/AI-API-Gateway-Rankings",
+  "stars": 579,
+  "description": "AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code API relay · AI API gateway comparison · best AI API gateways · AI API provider rankings · third-party AI API providers · LLM API provider comparison ",
+  "words": 2828,
+  "alerts": 119,
+  "score": 42.1,
+  "top": [
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 83,
+    "snippet": "&lt;p align=&quot;center&quot;&gt;&lt;sub&gt;keywords: AI API gateway rankin<mark>g · O</mark>penAI API reseller · Claude API relay · cheapest OpenAI API …"
+   },
+   {
+    "rule": "EmojiStructure",
+    "message": "Emoji in a heading or bullet. Delete it.",
+    "count": 11,
+    "snippet": "<mark>## ✨</mark> Overview"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'Tier Overview'.",
+    "count": 11,
+    "snippet": "## <mark>Tier Overview</mark>"
+   }
+  ]
+ },
+ {
+  "repo": "future-agi/omega",
+  "url": "https://github.com/future-agi/omega",
+  "stars": 541,
+  "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+  "words": 5085,
+  "alerts": 163,
+  "score": 32.1,
+  "top": [
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 73,
+    "snippet": "s · I"
+   },
+   {
+    "rule": "Arrow",
+    "message": "Arrow character. Use words: 'to', 'then', or commas between menu steps.",
+    "count": 25,
+    "snippet": "[Docker deployment guide <mark>→</mark>](docs/public-docs/deploy/docker.md)"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 21,
+    "snippet": "…eams built to achieve goals and self-improve.** Give an agen<mark>t —</mark> or an entire autonomous organization — a goal, connect your…"
+   }
+  ]
+ },
+ {
+  "repo": "larpcity/larpcity-neo",
+  "url": "https://github.com/larpcity/larpcity-neo",
+  "stars": 494,
+  "description": "LarpCity Neo: experimental C++ edition of LarpCity. NOT the regular release (that is larpcity/larp).",
+  "words": 4731,
+  "alerts": 18,
+  "score": 3.8,
+  "top": [
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 5,
+    "snippet": "* · C"
+   },
+   {
+    "rule": "CurlyQuotes",
+    "message": "Use straight quotes (''' not '’').",
+    "count": 5,
+    "snippet": "| Buffer bindings | Reuse a recording list<mark>’</mark>s existing buffer hold for repeated bindings and keep a refe…"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'Changes since Test 10'.",
+    "count": 5,
+    "snippet": "### <mark>Changes since Test 10</mark>"
+   }
+  ]
+ },
+ {
+  "repo": "Intelfy-Co/virality-skills",
+  "url": "https://github.com/Intelfy-Co/virality-skills",
+  "stars": 494,
+  "description": "Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do.",
+  "words": 900,
+  "alerts": 7,
+  "score": 7.8,
+  "top": [
+   {
+    "rule": "CurlyQuotes",
+    "message": "Use straight quotes ('\"' not '“').",
+    "count": 6,
+    "snippet": "Try asking <mark>“</mark>Make an equipment shop for my Roblox game.” The agent shows …"
+   },
+   {
+    "rule": "Bold",
+    "message": "More than 4 bold phrases. Bold everything and nothing stands out.",
+    "count": 1,
+    "snippet": "<mark>**Claude Code**</mark>, as a plugin:"
+   }
+  ]
+ },
+ {
+  "repo": "bharinosha/portfolio-analysis",
+  "url": "https://github.com/bharinosha/portfolio-analysis",
+  "stars": 482,
+  "description": "Portfolio analysis for US stocks: performance metrics (CAGR, Sharpe, Sortino, max drawdown, Calmar), efficient frontier, max Sharpe and min-vol portfolios, Monte Carlo, risk parity and rebalancing. CLI + Python, live Yahoo Finance prices, no API key.",
+  "words": 482,
+  "alerts": 10,
+  "score": 20.7,
+  "top": [
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 6,
+    "snippet": "e · I"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 4,
+    "snippet": "&lt;p align=&quot;center&quot;&gt;&lt;em&gt;Portfolio analysis for US stock<mark>s —</mark> performance metrics, the efficient frontier, and rebalancin…"
+   }
+  ]
+ },
+ {
+  "repo": "ampdonortrolley/antimicrox-Enhanced",
+  "url": "https://github.com/ampdonortrolley/antimicrox-Enhanced",
+  "stars": 477,
+  "description": "Unofficial enhanced fork of AntiMicroX 3.4.1 (GPL-3.0). Per-game auto profiles, gyro aiming, macro recorder, 1 000 Hz polling, latency monitor. Windows x64.",
+  "words": 908,
+  "alerts": 37,
+  "score": 40.7,
+  "top": [
+   {
+    "rule": "Arrow",
+    "message": "Arrow character. Use words: 'to', 'then', or commas between menu steps.",
+    "count": 9,
+    "snippet": "| Any pad <mark>→</mark> keyboard / mouse | ✅ | ✅ |"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 8,
+    "snippet": "&lt;img src=&quot;assets/banner.svg&quot; alt=&quot;AntiMicro<mark>X —</mark> Enhanced&quot; width=&quot;100%&quot;&gt;"
+   },
+   {
+    "rule": "AIWordsSoft",
+    "message": "Likely AI word 'Enhanced'. Use the plain word or cut it.",
+    "count": 8,
+    "snippet": "&lt;img src=&quot;assets/banner.svg&quot; alt=&quot;AntiMicroX — <mark>Enhanced</mark>&quot; width=&quot;100%&quot;&gt;"
+   }
+  ]
+ },
+ {
+  "repo": "Archmorattle/ExplorerPatcher-Enhanced",
+  "url": "https://github.com/Archmorattle/ExplorerPatcher-Enhanced",
+  "stars": 476,
+  "description": "Unofficial enhanced fork of ExplorerPatcher 26100.6 (GPL-2.0). Settings GUI over the INI, presets, crash guard, one-command rollback, update channels. Windows 11 22H2+ x64.",
+  "words": 867,
+  "alerts": 39,
+  "score": 45.0,
+  "top": [
+   {
+    "rule": "Arrow",
+    "message": "Arrow character. Use words: 'to', 'then', or commas between menu steps.",
+    "count": 14,
+    "snippet": "| Crash guard: 3 Explorer crashes <mark>→</mark> auto revert | ❌ | ✅ |"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 10,
+    "snippet": "&lt;img src=&quot;assets/banner.svg&quot; alt=&quot;ExplorerPatche<mark>r —</mark> Enhanced&quot; width=&quot;100%&quot;&gt;"
+   },
+   {
+    "rule": "AIWordsSoft",
+    "message": "Likely AI word 'Enhanced'. Use the plain word or cut it.",
+    "count": 7,
+    "snippet": "&lt;img src=&quot;assets/banner.svg&quot; alt=&quot;ExplorerPatcher — <mark>Enhanced</mark>&quot; width=&quot;100%&quot;&gt;"
+   }
+  ]
+ },
+ {
+  "repo": "AmberVendorRuminate/btcrecover-Enhanced",
+  "url": "https://github.com/AmberVendorRuminate/btcrecover-Enhanced",
+  "stars": 475,
+  "description": "Unofficial enhanced fork of btcrecover 0.17.13 (GPL-2.0). Wizard instead of CLI, wallet/KDF auto-detect, checkpointed GPU runs, seed-typo model, reports. Windows x64, offline.",
+  "words": 989,
+  "alerts": 36,
+  "score": 36.4,
+  "top": [
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 12,
+    "snippet": "&lt;img src=&quot;assets/banner.svg&quot; alt=&quot;btcrecove<mark>r —</mark> Enhanced&quot; width=&quot;100%&quot;&gt;"
+   },
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 9,
+    "snippet": "&lt;sub&gt;~9.7 M<mark>B · x</mark>64 · Python bundled · signed&lt;/sub&gt;"
+   },
+   {
+    "rule": "AIWordsSoft",
+    "message": "Likely AI word 'Enhanced'. Use the plain word or cut it.",
+    "count": 7,
+    "snippet": "&lt;img src=&quot;assets/banner.svg&quot; alt=&quot;btcrecover — <mark>Enhanced</mark>&quot; width=&quot;100%&quot;&gt;"
+   }
+  ]
+ },
+ {
+  "repo": "AdmiralForum50/QuickLook-Enhanced",
+  "url": "https://github.com/AdmiralForum50/QuickLook-Enhanced",
+  "stars": 473,
+  "description": "Unofficial enhanced fork of QuickLook 4.1.0 (GPL-3.0). Space-bar previews for 180+ formats incl. RAW, HEIC, archives, fonts. Low-RAM mode, GPU video, plugin SDK. Windows x64.",
+  "words": 852,
+  "alerts": 33,
+  "score": 38.7,
+  "top": [
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 11,
+    "snippet": "&lt;img src=&quot;assets/banner.svg&quot; alt=&quot;QuickLoo<mark>k —</mark> Enhanced&quot; width=&quot;100%&quot;&gt;"
+   },
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 8,
+    "snippet": "&lt;sub&gt;~9.7 M<mark>B · x</mark>64 · signed&lt;/sub&gt;"
+   },
+   {
+    "rule": "Arrow",
+    "message": "Arrow character. Use words: 'to', 'then', or commas between menu steps.",
+    "count": 7,
+    "snippet": "**Windows protected your PC <mark>→</mark> More info → Run anyway.** One time; the installer is signed…"
+   }
+  ]
+ },
+ {
+  "repo": "Archivelyafill/ludusavi-Enhanced",
+  "url": "https://github.com/Archivelyafill/ludusavi-Enhanced",
+  "stars": 472,
+  "description": "Unofficial enhanced fork of ludusavi 0.25.0 (MIT). Automatic encrypted save backups, dedup store, WebDAV/S3/SFTP sync, diff-verified restores. Windows x64.",
+  "words": 958,
+  "alerts": 45,
+  "score": 47.0,
+  "top": [
+   {
+    "rule": "Arrow",
+    "message": "Arrow character. Use words: 'to', 'then', or commas between menu steps.",
+    "count": 16,
+    "snippet": "| Content dedup (6 GB <mark>→</mark> 412 MB typical) | ❌ | ✅ |"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 10,
+    "snippet": "&lt;img src=&quot;assets/banner.svg&quot; alt=&quot;ludusav<mark>i —</mark> Enhanced&quot; width=&quot;100%&quot;&gt;"
+   },
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 8,
+    "snippet": "&lt;sub&gt;~9.7 M<mark>B · x</mark>64 · signed&lt;/sub&gt;"
+   }
+  ]
+ },
+ {
+  "repo": "agentassistantrouter/r2modman-Enhanced",
+  "url": "https://github.com/agentassistantrouter/r2modman-Enhanced",
+  "stars": 470,
+  "description": "Unofficial enhanced fork of r2modmanPlus 3.1.44 (MIT). Snapshots with diff restore, dependency graph, offline cache, share codes. Thunderstore client for Windows x64.",
+  "words": 1034,
+  "alerts": 51,
+  "score": 49.3,
+  "top": [
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 12,
+    "snippet": "&lt;img src=&quot;assets/banner.svg&quot; alt=&quot;r2modma<mark>n —</mark> Enhanced&quot; width=&quot;100%&quot;&gt;"
+   },
+   {
+    "rule": "CurlyQuotes",
+    "message": "Use straight quotes ('\"' not '“').",
+    "count": 10,
+    "snippet": "| Per-mod notes and <mark>“</mark>do not touch” pins | ❌ | ✅ |"
+   },
+   {
+    "rule": "Arrow",
+    "message": "Arrow character. Use words: 'to', 'then', or commas between menu steps.",
+    "count": 10,
+    "snippet": "…for any freshly published unsigned build. Click **More info <mark>→</mark> Run anyway** once. The 3.2.1 installer is signed; later lau…"
+   }
+  ]
+ },
+ {
+  "repo": "TaobaoTmall-AlgorithmProducts/wearact",
+  "url": "https://github.com/TaobaoTmall-AlgorithmProducts/wearact",
+  "stars": 470,
+  "description": "",
+  "words": 1163,
+  "alerts": 64,
+  "score": 55.0,
+  "top": [
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for '🚀 Open Resources'.",
+    "count": 17,
+    "snippet": "&lt;h2 id=&quot;resources&quot;&gt;<mark>🚀 Open Resources</mark>&lt;/h2&gt;"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 11,
+    "snippet": "1 —"
+   },
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 11,
+    "snippet": "\n- **⚡ Real-Time Streaming (`35.2 FPS` @ 480p)**:"
+   }
+  ]
+ },
+ {
+  "repo": "AreaScreenSteal/Optimizer-Enhanced",
+  "url": "https://github.com/AreaScreenSteal/Optimizer-Enhanced",
+  "stars": 468,
+  "description": "Unofficial enhanced fork of Optimizer 16.7 (GPL-3.0). Profiles, registry undo points with diffed restore, telemetry endpoint map, conflict review. Windows 10/11 x64.",
+  "words": 930,
+  "alerts": 44,
+  "score": 47.3,
+  "top": [
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 14,
+    "snippet": "&lt;img src=&quot;assets/banner.svg&quot; alt=&quot;Optimize<mark>r —</mark> Enhanced&quot; width=&quot;100%&quot;&gt;"
+   },
+   {
+    "rule": "AIWordsSoft",
+    "message": "Likely AI word 'Enhanced'. Use the plain word or cut it.",
+    "count": 10,
+    "snippet": "&lt;img src=&quot;assets/banner.svg&quot; alt=&quot;Optimizer — <mark>Enhanced</mark>&quot; width=&quot;100%&quot;&gt;"
+   },
+   {
+    "rule": "Arrow",
+    "message": "Arrow character. Use words: 'to', 'then', or commas between menu steps.",
+    "count": 10,
+    "snippet": "**Windows protected your PC <mark>→</mark> More info → Run anyway.** One time; the installer is signed…"
+   }
+  ]
+ },
+ {
+  "repo": "openface-ai/openface",
+  "url": "https://github.com/openface-ai/openface",
+  "stars": 466,
+  "description": "",
+  "words": 2146,
+  "alerts": 66,
+  "score": 30.8,
+  "top": [
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 24,
+    "snippet": "\n- **Zero Central Weight Storage:**"
+   },
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'Core Architecture & Features'.",
+    "count": 19,
+    "snippet": "## <mark>Core Architecture &amp; Features</mark>"
+   },
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 7,
+    "snippet": "…s and datasets remain permanently verifiable and downloadabl<mark>e—</mark>even if centralized hubs go offline, delist repositories, or…"
+   }
+  ]
+ },
+ {
+  "repo": "AlchemistModify/Sparrow-Wallet-Enhanced",
+  "url": "https://github.com/AlchemistModify/Sparrow-Wallet-Enhanced",
+  "stars": 466,
+  "description": "Unofficial enhanced fork of Sparrow Wallet 2.3.0 (Apache-2.0). Portable vault, batch PSBT payouts, device fingerprint pinning, UTXO health. Windows x64, bundled JRE.",
+  "words": 1022,
+  "alerts": 42,
+  "score": 41.1,
+  "top": [
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 16,
+    "snippet": "&lt;img src=&quot;assets/banner.svg&quot; alt=&quot;Sparrow Walle<mark>t —</mark> Enhanced&quot; width=&quot;100%&quot;&gt;"
+   },
+   {
+    "rule": "AIWordsSoft",
+    "message": "Likely AI word 'Enhanced'. Use the plain word or cut it.",
+    "count": 8,
+    "snippet": "&lt;img src=&quot;assets/banner.svg&quot; alt=&quot;Sparrow Wallet — <mark>Enhanced</mark>&quot; width=&quot;100%&quot;&gt;"
+   },
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 8,
+    "snippet": "&lt;sub&gt;~9.7 M<mark>B · x</mark>64 · signed&lt;/sub&gt;"
+   }
+  ]
+ },
+ {
+  "repo": "AssassinMedicStage/vanitygen-plusplus-Enhanced",
+  "url": "https://github.com/AssassinMedicStage/vanitygen-plusplus-Enhanced",
+  "stars": 465,
+  "description": "Unofficial enhanced fork of vanitygen-plusplus 0.2.1 (AGPL-3.0). GUI vanity address generator, 100+ chains, GPU+CPU scheduler, verified exports, offline by default. Windows x64.",
+  "words": 897,
+  "alerts": 38,
+  "score": 42.4,
+  "top": [
+   {
+    "rule": "EmDash",
+    "message": "Em dash. Use a period, comma, or parentheses.",
+    "count": 9,
+    "snippet": "&lt;h1 align=&quot;center&quot;&gt;Vanitygen+<mark>+ —</mark> Enhanced&lt;/h1&gt;"
+   },
+   {
+    "rule": "AIWordsSoft",
+    "message": "Likely AI word 'Enhanced'. Use the plain word or cut it.",
+    "count": 7,
+    "snippet": "&lt;h1 align=&quot;center&quot;&gt;Vanitygen++ — <mark>Enhanced</mark>&lt;/h1&gt;"
+   },
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 6,
+    "snippet": "&lt;sub&gt;~9.7 M<mark>B · x</mark>64 · signed&lt;/sub&gt;"
+   }
+  ]
+ },
+ {
+  "repo": "Jaciezyt/bot-avatar",
+  "url": "https://github.com/Jaciezyt/bot-avatar",
+  "stars": 451,
+  "description": "A flat character avatar that turns its head and eyes toward the cursor (2.5D, WebGL)",
+  "words": 415,
+  "alerts": 0,
+  "score": 0.0,
+  "top": []
+ },
+ {
+  "repo": "xikhar/playbanana3",
+  "url": "https://github.com/xikhar/playbanana3",
+  "stars": 437,
+  "description": "Turn a picture and its Nano Banana 3 maps (depth, normals, segments, layers) into an orbitable 3D scene",
+  "words": 595,
+  "alerts": 2,
+  "score": 3.4,
+  "top": [
+   {
+    "rule": "Bold",
+    "message": "More than 4 bold phrases. Bold everything and nothing stands out.",
+    "count": 1,
+    "snippet": "<mark>**Live demo: https://xikhar.github.io/playbanana3/**</mark>"
+   },
+   {
+    "rule": "AIWordsSoft",
+    "message": "Likely AI word 'landscape'. Use the plain word or cut it.",
+    "count": 1,
+    "snippet": "…idor work best, because most surfaces face the camera. Wide <mark>landscape</mark> views tear more when you orbit."
+   }
+  ]
+ },
+ {
+  "repo": "ThinkOffApp/tensorfold-iphone",
+  "url": "https://github.com/ThinkOffApp/tensorfold-iphone",
+  "stars": 414,
+  "description": "TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.",
+  "words": 1769,
+  "alerts": 21,
+  "score": 11.9,
+  "top": [
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for 'Demo Video'.",
+    "count": 10,
+    "snippet": "## <mark>Demo Video</mark>"
+   },
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 5,
+    "snippet": "\n- **On-device voice chat (`Sources/Voice/`):**"
+   },
+   {
+    "rule": "MiddleDot",
+    "message": "Dot used as a separator. Use a comma, a period, or a line break.",
+    "count": 4,
+    "snippet": "o · M"
+   }
+  ]
+ },
+ {
+  "repo": "marselnenaj/tachyon",
+  "url": "https://github.com/marselnenaj/tachyon",
+  "stars": 403,
+  "description": "A world geocoder in a single Rust binary. Nearly 10x smaller than Photon, 3,250 req/s on 8 GB RAM, 625 req/s on 2 GB RAM, drop-in Photon API.",
+  "words": 1387,
+  "alerts": 12,
+  "score": 8.7,
+  "top": [
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 6,
+    "snippet": "\n- **Compact shard profiles:**"
+   },
+   {
+    "rule": "HeadingAside",
+    "message": "Parenthetical aside in a heading. A heading is a label; move the aside into the body or cut it.",
+    "count": 5,
+    "snippet": "## Quick start <mark>(10 seconds, no build required)</mark>"
+   },
+   {
+    "rule": "Bold",
+    "message": "More than 4 bold phrases. Bold everything and nothing stands out.",
+    "count": 1,
+    "snippet": "…ry-mapped file (`.idx`). The entire OpenStreetMap planet is <mark>**9.6x smaller on disk than Photon**</mark> (220 prebuilt shards on GHCR), sustains **3,625 req/s on 8 …"
+   }
+  ]
+ },
+ {
+  "repo": "vanwayplus/open_solved_jepa",
+  "url": "https://github.com/vanwayplus/open_solved_jepa",
+  "stars": 396,
+  "description": "",
+  "words": 689,
+  "alerts": 29,
+  "score": 42.1,
+  "top": [
+   {
+    "rule": "HeadingCase",
+    "message": "Use sentence case for '1. Spec-by-Spec Replication Table (*************** vs. *******************)'.",
+    "count": 11,
+    "snippet": "1. Spec-by-Spec Replication Table (*************** vs. *******************)"
+   },
+   {
+    "rule": "HeadingAside",
+    "message": "Parenthetical aside in a heading. A heading is a label; move the aside into the body or cut it.",
+    "count": 6,
+    "snippet": "(*************** vs. *******************)"
+   },
+   {
+    "rule": "InlineHeaderList",
+    "message": "Bold-header list item. Convert to prose or a plain list.",
+    "count": 6,
+    "snippet": "\n1. **Orthogonal SigLIP Decomposition**:"
+   }
+  ]
+ }
+]
