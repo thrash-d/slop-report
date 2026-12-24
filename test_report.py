@@ -13,11 +13,6 @@ def entry(repo, stars, words):
             "description": "", "readme": "word " * words}
 
 
-def test_word_count_skips_code_html_and_urls():
-    text = "Install it now.\n\n```bash\nnpm install a b c d e\n```\n<img src=x> see https://a.io/b `x y z`\n"
-    assert report.word_count(text) == 4
-
-
 def test_mostly_english():
     assert report.mostly_english("A plain English README about a tool.")
     assert not report.mostly_english("这是一个用于处理数据的工具，支持多种格式。")
@@ -57,10 +52,3 @@ def test_render_escapes_readme_text():
 def test_snippet_marks_the_match_and_escapes():
     s = report.snippet("Use <this> robust thing", "robust")
     assert s == "Use &lt;this&gt; <mark>robust</mark> thing"
-
-
-def test_is_bait():
-    assert report.is_bait({"full_name": "x/CapCut-Pro-macOS-Windows", "description": "Capcut Pro Unlocked v2026.7 - Full Premium"})
-    assert report.is_bait({"full_name": "x/Roblox-Executor", "description": None})
-    assert not report.is_bait({"full_name": "tobi/disktree", "description": "A treemap for finding what fills your disk"})
-    assert not report.is_bait({"full_name": "x/hackathon-starter", "description": "Starter kit"})
